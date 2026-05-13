@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/port-forwarding-on-the-netgear-mr814-router",
+  "title": "Port Forwarding on the Netgear MR814 Router",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:59.994165+00:00",
+  "text": "Port Forwarding on the Netgear MR814 Router\nLast updated: April 22, 2024\nThis guide will walk you through setting up a simple port forward on your\nNetgear MR814\nor similar\nrouter\n.\nStep 1\n: Login to your router.\nGo to http://192.168.0.1/basicsetting.htm default username is \u201cPassword\u201d and the password is \u201cpassword\u201d\nStep 2\n: In the menu on the left side of the page, look for the \u201cAdvanced\u201d menu and then click on \u201cPort Forwarding\u201d.\nStep 3\n: Select the service you want to forward.\nWe\u2019re using HTTP (web server) in this example. You can choose from the other pre-defined ones available or define your own custom service using the \u201cAdd Custom Service\u201d button to use PC\u00a0Anywhere or Remote Desktop for example.\nStep 4\n: Enter the IP address of the target machine on your network that the traffic gets forwarded to.\nStep 5\n: Click the \u201cAdd\u201d button to save the rule.\nStep 6\n: Check the finished rule for accuracy and then you\u2019re done.\nRemember that opening and forwarding ports on a router effectively exposes your internal network to the Internet. You should only open the ports that are needed to get your applications to\u00a0work and always make sure your computers have all the latest patches and security updates applied in order to minimize the possibility of someone compromising your network.",
+  "raw_file": "raw/support_knowledgebase_port-forwarding-on-the-netgear-mr814-router_2742e80d55.html"
+}

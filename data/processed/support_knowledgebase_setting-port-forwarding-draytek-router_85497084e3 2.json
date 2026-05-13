@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/setting-port-forwarding-draytek-router",
+  "title": "How to Port Forward a Draytek Router",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:06:01.548735+00:00",
+  "text": "How to Port Forward a Draytek Router\nLast updated: April 8, 2024\nStep 1:\nLogin to the Draytek router via the default gateway address.\nStep 2:\nClick on \u201cNAT\u201d and then \u201cPort Redirection.\u201d\nStep 3:\nClick on \u201c1.\u201d\nStep 4:\nClick \u201cEnable.\u201d Set the Mode to \u201cSingle.\u201d Enter a Service Name, Public Port, Private Port and Private IP. Set the Protocol to \u201cTCP\u201d and WAN Interface to \u201cAll.\u201d \u00a0Click \u201cOk.\u201d\nStep 5:\nClick on \u201c2.\u201d Fill in the boxes with the same information given in step 4. Set the\u00a0Protocol to \u201cUDP.\u201d Click \u201cOk.\u201d\nYou should now be able to connect to your device via a web browser. Simply enter your hostname followed by the port number into the address bar. For example http://hostname.ddns.net:8000\nPlease\u00a0Note:\nIf you are using a mobile application, you will simply need to use your hostname to connect. The application should already specify the port when attempting to make the connection.\n.",
+  "raw_file": "raw/support_knowledgebase_setting-port-forwarding-draytek-router_85497084e3.html"
+}

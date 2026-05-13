@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/ip-supported-d-link-routers",
+  "title": "D-Link Routers With No-IP Support",
+  "category": "routers-and-firewalls",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:27:53.380260+00:00",
+  "text": "D-Link Routers With No-IP Support\nLast updated: March 6, 2024\nBelow is\u00a0a list of\u00a0D-Link router models that support No-IP.\nAlways make sure you\u2019re updated to the most recent firmware version before attempting to set up DDNS on your router.\nCOVR-1100\nCOVR-1100\nCOVR-1102\nCOVR-1102\nCOVR-1103\nCOVR-1103\nCOVR-L1900\nCOVR-X1860\nCOVR-X1870\nDIR-1260\nDIR-1750\nDIR-1950\nDIR-2150\nDIR-821\nDIR-822\nDIR-822\nDIR-825\nDIR-L1900\nDIR-LX1870\nDIR-X1550\nDIR-X1560\nDIR-X1860\nDIR-X1860\nDIR-X1870\nDIR-X3260\nDIR-X5460\nHere are instructions for how exactly to configure DDNS on your D-Link router.\nIf you run into any issues during the process of configuring your D-Link router feel free to check out our\ntroubleshooting guide\n, or open a\nticket\n.",
+  "raw_file": "raw/support_knowledgebase_ip-supported-d-link-routers_a169cd361b.html"
+}

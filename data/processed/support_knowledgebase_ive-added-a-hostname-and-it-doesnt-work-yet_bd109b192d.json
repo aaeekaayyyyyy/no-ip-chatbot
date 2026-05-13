@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/ive-added-a-hostname-and-it-doesnt-work-yet",
+  "title": "I\u2019ve Added a Hostname and it Doesn\u2019t Work Yet.",
+  "category": "dns",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:15.512985+00:00",
+  "text": "I\u2019ve Added a Hostname and it Doesn\u2019t Work Yet.\nLast updated: October 29, 2015\nAdditions and changes to domains and hostnames can take up to one minute to become live on our primary server and up to 5 minutes to become live on our backup DNS servers. It is recommended to make sure you can connect to your server using the public IP address, instead of just your hostname to rule out any possible network configuration issues on your end.\nYou can easily find your IP address by visiting\nwww.portchecktool.com\n.",
+  "raw_file": "raw/support_knowledgebase_ive-added-a-hostname-and-it-doesnt-work-yet_bd109b192d.html"
+}

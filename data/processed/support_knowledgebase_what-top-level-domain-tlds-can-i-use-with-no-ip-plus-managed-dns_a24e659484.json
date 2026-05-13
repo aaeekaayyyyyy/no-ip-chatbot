@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-top-level-domain-tlds-can-i-use-with-no-ip-plus-managed-dns",
+  "title": "What Top Level Domain TLDs Can I Use With No-IP?",
+  "category": "managed-dns",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:28:25.469780+00:00",
+  "text": "What Top Level Domain TLDs Can I Use With No-IP?\nLast updated: June 6, 2023\nWe do not restrict any TLDs from being added to our system. \u00a0There are some issues with some country code TLDs such as .de/nl/dk. They work, but may require some interaction with our\nsupport\ndepartment.\nThis\u00a0applies\u00a0to pointing\u00a0a domain registered elsewhere to No-IP\u2019s Plus Managed DNS or Pro Dynamic DNS service. If you want a list of domains that can be purchased or transferred to us, check out our\ndomain registration\npage.",
+  "raw_file": "raw/support_knowledgebase_what-top-level-domain-tlds-can-i-use-with-no-ip-plus-managed-dns_a24e659484.html"
+}

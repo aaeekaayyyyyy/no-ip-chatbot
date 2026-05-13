@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/setup-ddns-trendnet-camera",
+  "title": "How to Setup DDNS in a Trendnet Camera",
+  "category": "update-clients",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:29:01.605663+00:00",
+  "text": "How to Setup DDNS in a Trendnet Camera\nLast updated: April 8, 2024\nThis guide will help you setup and configure Dynamic DNS within your Trendnet Camera. Using the integrated Dynamic DNS in your camera means that you don\u2019t have to keep your computer running all the time on your network in order to access your camera remotely.\nStep 1:\nLogin to your Trendnet camera using the local IP address.\nStep 2:\nClick \u201cAdministration.\u201d\nStep\n3:\nClick\u00a0\u201cConfiguration\u201d and then \u201cNetwork\u201d in the left-hand navigation bar.\nStep 4:\nClick\n\u201cEnable\u201d in the Dynamic DNS section and then select No-IP from the \u201cService Provider\u201d drop down.\nStep 5:\nInput the following information:\nHost name:\nall.ddnskey.com\nUsername/E-mail\n:\u00a0Your\u00a0DDNS Key Username / Email\nPassword/Key\n:\u00a0Your DDNS Key Password\nDDNS Key\nusernames and passwords are created individually for each hostname or group of hostnames. They\u00a0are generated\u00a0from the\nDNS Records\npage in your account.\nStep 6:\nClick \u201cSave\u201d at the bottom of the page.\nCongratulations, your Trendnet camera will now send No-IP updates whenever\u00a0the IP address changes.\nYou can learn more about using\nNo-IP and Cameras here.",
+  "raw_file": "raw/support_knowledgebase_setup-ddns-trendnet-camera_d478f763f2.html"
+}

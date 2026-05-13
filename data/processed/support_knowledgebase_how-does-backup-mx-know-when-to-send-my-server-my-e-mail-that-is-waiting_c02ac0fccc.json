@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/how-does-backup-mx-know-when-to-send-my-server-my-e-mail-that-is-waiting",
+  "title": "Backup MX: Sending Waiting Email",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:31:07.274111+00:00",
+  "text": "Backup MX: Sending Waiting Email\nLast updated: May 1, 2022\nOur mail servers run on a schedule where they will attempt to deliver your email at the next scheduled interval. \u00a0This interval is normally anywhere from 5 to 25 minutes depending on how long the email has been queued in our system. \u00a0If your mail server has been offline for several days the interval may be longer before your messages are de-queued from our mail spool.\nNote\n:\nPlease make sure that your server is truly functional when you put it back online.\u00a0If your server is responsive, but explicitly rejects a message we try to deliver, then that message will bounce. We do not keep copies of bounced emails.\nDid this answer your question? If not please don\u2019t hesitate to contact our\nsupport\nteam for additional assistance.",
+  "raw_file": "raw/support_knowledgebase_how-does-backup-mx-know-when-to-send-my-server-my-e-mail-that-is-waiting_c02ac0fccc.html"
+}

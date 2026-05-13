@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/setting-ddns-zyxel-router",
+  "title": "How to Setup and Configure Dynamic DNS (DDNS) in a ZyXEL Router",
+  "category": "routers-and-firewalls",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:28:30.811739+00:00",
+  "text": "How to Setup and Configure Dynamic DNS (DDNS) in a ZyXEL Router\nLast updated: April 15, 2024\nStep 1:\nLogin to your\u00a0ZyXEL router via the default gateway.\nStep 2:\nClick on \u201cNetwork\u201d and then \u201cDDNS.\u201d\nStep 3:\nClick \u201cEnable Dynamic DNS.\u201d Enter the following information:\nService Provider:\nWWW.NO-IP.COM\nHost Name:\nall.ddnskey.com\nUser Name:\nDDNS Key Username\nPassword:\nDDNS Key Password\nDDNS Key\nusernames and passwords are created individually for each hostname or group of hostnames. They\u00a0are generated\u00a0from the\nDNS Records\npage in your account.\nStep 4:\nClick on \u201cApply.\u201d\nCongratulations, the ZyXEL router will now send No-IP updates whenever the IP address changes.",
+  "raw_file": "raw/support_knowledgebase_setting-ddns-zyxel-router_979fdc1277.html"
+}

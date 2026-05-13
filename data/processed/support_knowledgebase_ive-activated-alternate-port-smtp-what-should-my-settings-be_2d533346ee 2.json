@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/ive-activated-alternate-port-smtp-what-should-my-settings-be",
+  "title": "Alternate-port SMTP is active, what should my settings be?",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:06:55.195845+00:00",
+  "text": "Alternate-port SMTP is active, what should my settings be?\nLast updated: October 28, 2014\nOutbound server\n: smtp-auth.no-ip.com, port 3325.\nUsername:\nyourdomain.com\n@noip-smtp where\nyourdomain.com\nis the domain for which you bought the service.\nPassword:\nTo set your password, you must login to No-IP.com and click \u201cMail\u201d in the top navigation. Find your domain in the list with type smtp and click \u201cModify\u201d. Change your password there.\nNeed more help? Contact our friendly\nsupport\nteam for any addition assistance you require.",
+  "raw_file": "raw/support_knowledgebase_ive-activated-alternate-port-smtp-what-should-my-settings-be_2d533346ee.html"
+}

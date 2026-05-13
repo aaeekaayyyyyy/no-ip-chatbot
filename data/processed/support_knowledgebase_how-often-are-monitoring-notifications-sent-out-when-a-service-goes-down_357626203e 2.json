@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/how-often-are-monitoring-notifications-sent-out-when-a-service-goes-down",
+  "title": "Monitoring Notifications sent out when a service goes down?",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:05:34.366715+00:00",
+  "text": "Monitoring Notifications sent out when a service goes down?\nLast updated: April 22, 2024\nAfter the initial monitoring notification is sent out, the next notification will not be sent out for an additional 15 minutes.\nFrom this point on, the delay between messages will increase by 5 minutes on each notice until there is a recovery or change in status.",
+  "raw_file": "raw/support_knowledgebase_how-often-are-monitoring-notifications-sent-out-when-a-service-goes-down_357626203e.html"
+}

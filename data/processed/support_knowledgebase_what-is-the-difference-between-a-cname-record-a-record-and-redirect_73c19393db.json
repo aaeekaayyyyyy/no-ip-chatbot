@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-is-the-difference-between-a-cname-record-a-record-and-redirect",
+  "title": "What is the Difference Between a CNAME Record, A Record and Redirect?",
+  "category": "dns",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:25.251429+00:00",
+  "text": "What is the Difference Between a CNAME Record, A Record and Redirect?\nLast updated: July 15, 2025\nCNAME records, A records, and redirects each play a unique role in directing web traffic. Understanding their differences is essential for configuring your domain and website effectively.\nA Records\nAn\nA record\nis the actual DNS record. The name is resolved to\u00a0a corresponding IP address.\nAn example of an A record:\nwww.no-ip.com resolves to 204.16.252.112\nCNAME Records\nCNAME records\n(short for Canonical Name) map your hostname to another hostname. It is useful for pointing many hosts to the same place and updating them easily.\nAn example of a CNAME Record:\nwww.no-ip.com to www.noip.com\nEven though the domains are different, they still go to exactly the same place and follow the same DNS rules that are in place.\nRedirects\nRedirects\nare like CNAME records in a way, but different.\u00a0 Use a redirect if you want one domain to redirect to another.\nAn example of this is:\nwww.yourwebsite.com redirects to yourblog.blog.com, or by redirecting a short URL to one that is long.\nLearn More About DNS Records\nDid you find this article comparing Redirects vs. CNAME and A Records helpful? Click through to our\nKnowledge Base\nto read more articles and guides on the different\ntypes of DNS records\n.",
+  "raw_file": "raw/support_knowledgebase_what-is-the-difference-between-a-cname-record-a-record-and-redirect_73c19393db.html"
+}

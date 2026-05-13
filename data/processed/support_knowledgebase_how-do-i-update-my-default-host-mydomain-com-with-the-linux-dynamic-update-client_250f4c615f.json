@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/how-do-i-update-my-default-host-mydomain-com-with-the-linux-dynamic-update-client",
+  "title": "Updating a Host with the Linux Dynamic Update Client",
+  "category": "update-clients",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:37.818900+00:00",
+  "text": "Updating a Host with the Linux Dynamic Update Client\nLast updated: April 17, 2024\nHave a dynamic IP address and need to keep your domain or hostname reachable? Don\u2019t have access to a router with DDNS? Using the Linux Dynamic Update client is an easy, effective way to keep your IP updated.\nOnce you have\ninstalled the Linux DUC\n, you can run the Linux DUC in your terminal. At the minimum, your\nnoip-duc\ncommand needs to contain the following arguments: hostname/domains, username, and password.\nnoip-duc -g myhostname.ddns.net -u\u00a0ddnskeyusername -p\u00a0ddnskeypassword\nDDNS Key\nusernames and passwords are created individually for each hostname or group of hostnames. They\u00a0are generated\u00a0from the\nDNS Records\npage in your account.\nThis will start the program and\u00a0communication with our\u00a0update servers. If your IP is different than the one on your hostname specified, it will update your IP. Default behavior is to check every 5 minutes (It can\u2019t be lower than this).\nThere are a number of different features it supports, run\nnoip-duc \u2013help\nto see your options and be sure to check out the INSTALL.MD and README.MD files within the No-IP DUC download directory to see our full documentation and help information.\nLooking to update using IPv6? See our guide\nhere!",
+  "raw_file": "raw/support_knowledgebase_how-do-i-update-my-default-host-mydomain-com-with-the-linux-dynamic-update-client_250f4c615f.html"
+}

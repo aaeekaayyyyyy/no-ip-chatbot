@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/how-long-until-the-domain-i-just-registered-will-become-active",
+  "title": "How Long Until the Domain I just Registered is Active?",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:05:24.139242+00:00",
+  "text": "How Long Until the Domain I just Registered is Active?\nLast updated: April 22, 2024\nAfter you have registered a domain name with No-IP, it will take 24 -\u00a048 hours for your domain name to propagate to all of the root DNS servers. Your domain may show up in the\nWHOIS\ndatabase before it has fully propagated to the root DNS servers.",
+  "raw_file": "raw/support_knowledgebase_how-long-until-the-domain-i-just-registered-will-become-active_829e42c88b.html"
+}

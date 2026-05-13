@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/ive-changed-my-dns-servers-to-no-ip-but-my-domain-still-isnt-working",
+  "title": "I\u2019ve Changed My DNS Servers to No-IP, but My Domain Still Isn\u2019t Working?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:29:12.592905+00:00",
+  "text": "I\u2019ve Changed My DNS Servers to No-IP, but My Domain Still Isn\u2019t Working?\nLast updated: April 11, 2024\nPlease allow up to\u00a048 hours for the DNS name server update to fully propagate across the Internet.\nRecursive DNS servers, like the one you query locally at your ISP cache the name servers responsible for your domain depending on the particular TLD (top level domain) your domain is under. Some update rather quickly like .com/net, while others may take a little longer. Also, if your domain is cached locally on a recursive server, some name server operators opt to use higher TTLs (time to live) to reduce network traffic and load on their servers.\u00a0This\u00a0could delay the amount of time it takes for your domain to start resolving on our name servers.\nIf after\u00a048 hours your domain still isn\u2019t working, please contact No-IP\u2019s\nsupport\ndepartment.",
+  "raw_file": "raw/support_knowledgebase_ive-changed-my-dns-servers-to-no-ip-but-my-domain-still-isnt-working_81499a22d3.html"
+}

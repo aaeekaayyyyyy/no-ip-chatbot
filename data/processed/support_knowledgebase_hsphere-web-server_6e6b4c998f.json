@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/hsphere-web-server",
+  "title": "HSphere Web Server",
+  "category": "ssl-certificates",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:31:17.303918+00:00",
+  "text": "HSphere Web Server\nLast updated: October 28, 2014\nGenerating a Certificate Signing Request (CSR) using Hsphere\nPlease note, as of January 2011, all CSR\u2019s must be generated with a key length of 2048\nClick SSL on your control panel home page.\nEnable SSL for the domain in the list.\nClick the link at the top of the form that appears.\nOn the page that appears, confirm your details by clicking the \u201cSubmit\u201d button.\nThis data will be used to generate the certificate. Don\u2019t make changes to the data if you are not sure about the purpose of these changes.\nFollow the instructions that appear at the top of the next page.\nSSL Certificate Signing request. It includes the details that you submitted on the previous step. Use this request to get an SSL certificate from Network Solutions.\nSSL Server Private Key. This is the secret key to decrypt messages from your visitors. It must be stored in a secure place where it is inaccessible to others. Don\u2019t lose this key, you will need it if you get a permanent certificate.\nTemporary SSL Certificate. It validates your identity and confirms the public key to assure the visitors that they are communicating with your server, not any other party.\nCopy the signing request and private key for later use.",
+  "raw_file": "raw/support_knowledgebase_hsphere-web-server_6e6b4c998f.html"
+}

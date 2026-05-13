@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/how-do-i-allow-zone-transfers-to-another-dns-server",
+  "title": "How do I allow zone transfers to another DNS server?",
+  "category": "dns",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:16.146125+00:00",
+  "text": "How do I allow zone transfers to another DNS server?\nLast updated: April 10, 2024\nIf your Primary DNS is being Managed by No-IP, we can allow zone transfers and\u00a0notifications\u00a0to DNS servers outside of our network. You\u2019ll need to contact our\nsupport\ndepartment to set this up. When making this request, please make sure to note the IP addresses of the name servers you wish us to allow zone transfers to.\nNote\n:\nKeep in mind that No-IP has a very robust anycasted DNS network and sometimes adding third party DNS servers can make your DNS response times slower.",
+  "raw_file": "raw/support_knowledgebase_how-do-i-allow-zone-transfers-to-another-dns-server_ab86c2c5cf.html"
+}

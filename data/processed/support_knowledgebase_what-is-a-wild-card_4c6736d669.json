@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-is-a-wild-card",
+  "title": "What Does a Wild Card Do?",
+  "category": "general",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:23.288075+00:00",
+  "text": "What Does a Wild Card Do?\nLast updated: April 10, 2024\nA wild card allows anything typed before your hostname to be resolved to your IP address. For example if you enable wild cards for hostname\nmyhostname.ddns.net\n, hostnames like\nwww.myhostname.ddns.net\nor example\n.myhostname.ddns.net\nwould resolve to the same IP address as\nmyhostname.ddns.net\n.",
+  "raw_file": "raw/support_knowledgebase_what-is-a-wild-card_4c6736d669.html"
+}

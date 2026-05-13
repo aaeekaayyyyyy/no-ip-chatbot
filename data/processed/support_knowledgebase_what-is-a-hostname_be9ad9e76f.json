@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-is-a-hostname",
+  "title": "What is a Hostname?",
+  "category": "dns",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:20.751660+00:00",
+  "text": "What is a Hostname?\nLast updated: October 19, 2022\nThe term hostname refers to the unique part\nof a sub-domain that\nidentifies a host on the Internet. In\nwww.noip.com\n, \u201c\nwww\u201d\nis the hostname. In that same example, noip.com is the domain name. The host portion prepended to the domain name is often referred to as the hostname, and that is how we use the term here. Our free dynamic DNS service offers free hostnames on\u00a0No-IP owned domains i.e. yourhostname.ddns.net. If you would like\nto create hostnames using your own domain name\n, you will need to register\u00a0a domain, and purchase\nPlus Managed DNS\n.",
+  "raw_file": "raw/support_knowledgebase_what-is-a-hostname_be9ad9e76f.html"
+}

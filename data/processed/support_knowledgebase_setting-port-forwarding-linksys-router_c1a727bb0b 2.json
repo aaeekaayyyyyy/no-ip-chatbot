@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/setting-port-forwarding-linksys-router",
+  "title": "How to Port Forward a Linksys Router",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:06:14.283517+00:00",
+  "text": "How to Port Forward a Linksys Router\nLast updated: April 8, 2024\nStep 1\n: Login to the Linksys router via the default gateway address.\nStep 2:\nClick on \u201cRouter Settings\u201d and then select\u00a0\u201cSecurity.\u201d\nStep\n3:\nClick on \u201cApps and Gaming\u201d and then \u201cSingle Port Forwarding.\u201d\nStep\n4:\nClick on \u201cAdd a New Single Port Forwarding.\u201d Fill in the Application Name, External Port, Internal Port and Device IP boxes. Select \u201cBoth\u201d under Protocol and click \u201cEnabled.\u201d\nStep\n5:\nClick \u201cSave.\u201d\nYou should now be able to connect to your device via a web browser. Simply enter your hostname followed by the port number into the address bar. For example http://hostname.ddns.net:8000\nPlease Note:\nIf you are using a mobile application, you will simply need to use your hostname to connect. The application should already specify the port when attempting to make the connection.",
+  "raw_file": "raw/support_knowledgebase_setting-port-forwarding-linksys-router_c1a727bb0b.html"
+}

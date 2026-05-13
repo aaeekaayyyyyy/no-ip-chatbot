@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/setup-dynamic-dns-netgear-router",
+  "title": "How to Setup and Configure Dynamic DNS in a Netgear Router (Genie Firmware)",
+  "category": "routers-and-firewalls",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:29:23.978799+00:00",
+  "text": "How to Setup and Configure Dynamic DNS in a Netgear Router (Genie Firmware)\nLast updated: July 30, 2025\nThis guide will help you setup and configure Dynamic DNS within your Netgear Router.\u00a0By using the integrated Dynamic DNS feature in your router, you can access your network remotely without needing to keep a computer running at all times.\nStep 1:\nLog into your Netgear router via the default gateway.\nStep 2:\nClick\u00a0\u201cAdvanced\u201d and then \u201cDynamic DNS.\u201d\nStep 3:\nCheck the box \u201cUse Dynamic DNS.\u201d\u00a0 Under\nService Provider\n, choose\u00a0\u201c\nwww.No-IP.com\n\u201d from the dropdown menu.\nInstead of using your No-IP account credentials, you can create and use\nDDNS Keys\n.\u00a0It\u00a0offers increased account security and better update client compatibility. The configurations will be:\nHostname: all.ddnskey.com\nUser Name: Your DDNS Key Username / Email\nPassword: Your DDNS Key Password\nStep 4:\nClick on \u201cApply.\u201d\nCongratulations, the Netgear router\u00a0will now send\u00a0us updates whenever the IP address changes.",
+  "raw_file": "raw/support_knowledgebase_setup-dynamic-dns-netgear-router_a4498a7fd3.html"
+}

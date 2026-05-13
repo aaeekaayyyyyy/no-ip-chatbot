@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/when-purchasing-mail-services-do-i-need-to-purchase-one-for-each-domain-i-want-to-use-it-with",
+  "title": "Mail Services: Do I Need a Service for Each Domain",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:46.965491+00:00",
+  "text": "Mail Services: Do I Need a Service for Each Domain\nLast updated: September 20, 2022\nYes.\nNo-IP email services are domain based, so email services would need to be purchased for individual domains or subdomains.\nFor example, if you own\nsomedomain.com\nand\nsomedomain.net\nand need POP3/IMAP for each domain, you would need to purchase POP/IMAP for each domain.",
+  "raw_file": "raw/support_knowledgebase_when-purchasing-mail-services-do-i-need-to-purchase-one-for-each-domain-i-want-to-use-it-with_5763c37289.html"
+}

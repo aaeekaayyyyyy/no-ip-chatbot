@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/setting-port-forwarding-zyxel-router",
+  "title": "How to Port Forward a ZyXEL Router",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:06:10.324817+00:00",
+  "text": "How to Port Forward a ZyXEL Router\nLast updated: January 7, 2026\nWhat You\u2019ll Learn In This Guide\nWhere ZyXEL routers place port forwarding and NAT settings\nHow to create a working port forwarding rule\nWhen firewall rules may also be required\nHow to test your forwarded port from outside your network\nHow to use a No-IP hostname for reliable remote access\nWhat is the Port Forwarding option on your\u00a0ZyXEL Router?\nHow to Port Forward a ZyXEL Router (Step-by-Step)\nPort forwarding is a method of routing connections over the internet to a device on a local network. By configuring port forwarding on your\u00a0ZyXEL\u00a0router, you can enable\u00a0a variety of services\u00a0such as remote access to a media server, hosting a game server, or self-hosting a website.\nStep 1\n: Login to the\u00a0ZyXEL router via the default gateway address.\nStep 2:\nClick on \u201cNetwork\u201d and then \u201cNAT.\u201d\nStep 3:\nOnce on the \u201cNAT\u201d page click \u201cApplication\u201d or \u00a0\u201cPort Forwarding\u201d, depending on your router.\nStep 4:\nClick on\u00a0\u201cActive.\u201d Enter a Service Name, Port Number and Server IP Address. Then click \u201cApply.\u201d\nYou should now be able to connect to your device via a web browser. Simply enter your hostname followed by the port number into the address bar. For example http://hostname.ddns.net:8000\nPlease\u00a0Note:\nIf you are using a mobile application, you will simply need to use your hostname to connect. The application should already specify the port when attempting to make the connection.",
+  "raw_file": "raw/support_knowledgebase_setting-port-forwarding-zyxel-router_ec858687c1.html"
+}

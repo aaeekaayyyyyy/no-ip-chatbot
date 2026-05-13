@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/changing-hostname-type-noip-com",
+  "title": "Changing Hostname Type",
+  "category": "my-no-ip",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:29:17.335199+00:00",
+  "text": "Changing Hostname Type\nLast updated: April 8, 2024\nYou have created a hostname and now need to change its record type to a redirect?\u00a0This guide will walk you through the steps to change your hostname type.\nStep 1\nClick\nDynamic DNS\nlocated on the left hand navigation bar and then click on\nNo-IP Hostnames\n. Once on the\nHostnames\npage you will see\u00a0the\u00a0hostname you created.\nNote:\nThe hostname cannot be updated to a new record type by clicking on \u201cModify\u201d. To change the record type you will need to delete\u00a0the hostname and recreate it.\nStep 2\nWhen viewing your list of hostnames click the \u201cx\u201d icon next to\nModify\nto remove the hostname you want to change. Once the hostname has been removed you can then re-add it by clicking\nAdd Hostname\n.\nStep 3\nRecreate the original hostname and then select the appropriate record, in this case \u201c\nWeb Redirect\u201d\n, and add the appropriate information.\nOnce the information is added simply click on\nAdd Hostname\n. Your hostname is now created and ready for use.\nThis guide will apply to any hostname and any record type that needs to be updated or changed. Simply follow the above steps and change step four to match whatever record type you want to use.",
+  "raw_file": "raw/support_knowledgebase_changing-hostname-type-noip-com_6d98c1014d.html"
+}

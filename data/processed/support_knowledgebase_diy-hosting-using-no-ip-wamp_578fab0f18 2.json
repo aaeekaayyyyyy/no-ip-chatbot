@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/diy-hosting-using-no-ip-wamp",
+  "title": "DIY Hosting Using No-IP & WAMP",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:05:42.974364+00:00",
+  "text": "DIY Hosting Using No-IP & WAMP\nLast updated: July 19, 2022\nBelow is the\u00a0complete step-by-step process for configuring your WAMP Server.\nStep 1:\nCreate a\nNo-IP\naccount and hostname. If you have not done so, please click\nhere\n.\nStep 2:\nInstall the WAMP Server software. This software is available for Windows-based machines only and can be found on\nWAMP\u2019s\nwebsite.\nHeed the warnings on this download page as well. Your Windows OS will require certain software and you may need to download them before hand:\nStep 3:\nAfter the software has been successfully downloaded, install the software.\u00a0Please be thorough and read each\u00a0page of the installation wizard as it may require you to have certain add ons required in the Windows OS.\nThis informational page will let you know which packages need to be \u201cup to date\u201d. Please review it so you do not run into any errors.\nSelect the components you require in this page.\nSet up a\u00a0folder to store your files.\nStep 4:\nFinish and launch!\nStep 5:\nIf you have an active Firewall running set the WAMP server as an exception in your Firewall.\nStep 6:\nAdd your website files to your directory.\nServer preferences (Directory & Listening Port) can be found by clicking on \u201cApache\u201d then \u201chttpd.conf\u201d\nStep 7:\nThe last step is to make sure that your port forwarding settings in your router are correctly configured. More port forwarding information can be found\nhere\n.",
+  "raw_file": "raw/support_knowledgebase_diy-hosting-using-no-ip-wamp_578fab0f18.html"
+}

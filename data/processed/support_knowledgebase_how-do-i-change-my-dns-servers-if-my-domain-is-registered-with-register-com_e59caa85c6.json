@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/how-do-i-change-my-dns-servers-if-my-domain-is-registered-with-register-com",
+  "title": "How do I change my DNS servers if my domain is registered with Register.com",
+  "category": "dns",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:17.455901+00:00",
+  "text": "How do I change my DNS servers if my domain is registered with Register.com\nLast updated: October 17, 2014\nSimply log into \u201cAccount Manager\u201d using your username and password and select the domain name for which you wish to change DNS Servers. You will need to be prepared with the names of the No-IP DNS Servers \u2013 information provided to you when you purchased DNS services from No-IP.\nUnder the heading \u201cDOMAIN NAME SYSTEM SERVERS (DNS SERVERS)\u201d enter the DNS Servers No-IP has provided and click the \u201cContinue\u201d button. When the confirmation page appears, click \u201cContinue\u201d again and the DNS Server change will be implemented.\nNote\n:\nDNS Server changes take between 24 and 72 hours (standard Internet propagation time) for the update to be completed globally.",
+  "raw_file": "raw/support_knowledgebase_how-do-i-change-my-dns-servers-if-my-domain-is-registered-with-register-com_e59caa85c6.html"
+}

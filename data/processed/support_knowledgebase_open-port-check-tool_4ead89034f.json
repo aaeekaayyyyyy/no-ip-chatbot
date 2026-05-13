@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/open-port-check-tool",
+  "title": "Port Check Tool: Test Your Port Forwarding Online",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:27:47.498980+00:00",
+  "text": "Port Check Tool: Test Your Port Forwarding Online\nLast updated: November 19, 2025\nWhat is the No\u2011IP Port Check Tool?\nPort Check Tool\nis a site owned and operated by No-IP. The site allows you to view your current public IP address. It also gives you the ability to run a test on the port number(s) you have forwarded within your router.\nThis information can be used for\ntroubleshooting port forwarding issues\nor configuring remote access. You can also test whether specific router ports have been\nforwarded correctly\n.\nTool\n\u200b\u200b\nSummary\nVisit the Port Check Tool website to automatically detect your current public IP.\nEnter the port number you forwarded on your router to test if the port is open or blocked.\nUse the tool to verify that your router\u2019s port forwarding setup is working properly.\nIf the port appears closed, inspect router firewall rules, ISP port\u2011blocks, or device listening on that port.\nIt\u2019s a free online utility and works without installing software, just via your web browser.\nCheck My Port\nNeed additional\u00a0help? Contact our\nsupport\nteam at any time for more assistance.\nList of Common Ports\nCommon Ports\nFTP\n21\nSSH\n22\nTelnet\n23\nSMTP\n25\nWeb\n80\nPop 3\n110\nIMAP\n143\nOther Applications\nRemote Desktop\n3389\nPC Anywhere\n5631\nFull Port List",
+  "raw_file": "raw/support_knowledgebase_open-port-check-tool_4ead89034f.html"
+}

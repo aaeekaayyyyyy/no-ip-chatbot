@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/if-i-sign-up-for-advanced-monitoring-and-want-to-make-use-of-the-failover-option-do-i-need-to-transfer-the-dns-hosting-to-you",
+  "title": "Failover in Advanced Monitoring: Transferring DNS Hosting",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:27:57.973835+00:00",
+  "text": "Failover in Advanced Monitoring: Transferring DNS Hosting\nLast updated: October 29, 2014\nYes, in order to make use of the failover option in Advanced Monitoring, your domain\u2019s DNS hosting must be managed by\nNo-IP Plus managed DNS\nservice.",
+  "raw_file": "raw/support_knowledgebase_if-i-sign-up-for-advanced-monitoring-and-want-to-make-use-of-the-failover-option-do-i-need-to-tran_01e567c2bb.html"
+}

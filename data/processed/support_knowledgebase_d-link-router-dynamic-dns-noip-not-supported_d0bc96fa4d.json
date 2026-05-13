@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/d-link-router-dynamic-dns-noip-not-supported",
+  "title": "My D-Link Router Does Not Include No-IP As An Integrated Dynamic DNS Provider",
+  "category": "routers-and-firewalls",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:27:54.670789+00:00",
+  "text": "My D-Link Router Does Not Include No-IP As An Integrated Dynamic DNS Provider\nLast updated: September 29, 2022\nD-Link Dynamic DNS service is terminated as of July 2nd, 2020.\nMove to No-IP\nfor free or save on a paid upgrade to maintain your remote access setup.\nAre you trying to set up No-IP Dynamic DNS (DDNS) on your D-Link router? This guide will walk you through how to set up DDNS with your D-Link router, even if No-IP is not listed in the DDNS section of your D-Link firmware.\nLogin to your D-Link router, ensure it is up-to-date with the latest firmware.\nNavigate to the DDNS service setting within the router and look for \u201cNo-IP\u201d in the DDNS dropdown.\nIf you do not see No-IP as a DDNS provider in your D-Link firmware, download\nNo-IP\u2019s Free Dynamic Update Client\nthat you can easily install on your Windows, Mac, or Linux machine. This small piece of software will run on your computer at the network you would like to access remotely and will keep your hostname active with the correct IP address.\nNavigate back to your D-Link router and Port Forward the port for the device you are trying to access. The following guide will help you Port Forward your D-Link Router.\nHow to Port Forward a D-Link Router\n.\nNeed Help Setting up No-IP DUC?\nHow to Install the Dynamic Update Client (DUC) on Windows\nHow to Install the Dynamic Update Client (DUC) on Mac\nHow to Install the Dynamic Update Client (DUC) on Linux",
+  "raw_file": "raw/support_knowledgebase_d-link-router-dynamic-dns-noip-not-supported_d0bc96fa4d.html"
+}

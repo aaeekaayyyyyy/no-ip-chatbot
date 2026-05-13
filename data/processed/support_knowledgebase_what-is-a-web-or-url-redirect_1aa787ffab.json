@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-is-a-web-or-url-redirect",
+  "title": "What is a Web or URL Redirect?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:28:38.013262+00:00",
+  "text": "What is a Web or URL Redirect?\nLast updated: April 10, 2024\nA web or URL redirect allows you to have one short name for a web page the has a long URL. For example you can have http://mysite.hopto.org redirect to http://www.asite.com/one/really/really/long/url/.\nYou can also use URL redirects to get around ISP\u2019s that block port 80. \u00a0For example http://mysite.hopto.org/ could redirect to a hostname running on a different port http://myothersite.hopto.org:8080/.",
+  "raw_file": "raw/support_knowledgebase_what-is-a-web-or-url-redirect_1aa787ffab.html"
+}

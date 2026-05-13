@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/i-am-behind-a-firewall-can-i-use-no-ip-coms-service",
+  "title": "I am Behind a Firewall. Can I Use No-IP\u2019s Service?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:29:11.959429+00:00",
+  "text": "I am Behind a Firewall. Can I Use No-IP\u2019s Service?\nLast updated: April 17, 2024\nIf you are behind a firewall, adding a hostname will only make an alias to your firewall and not your individual machine. In order to direct the requests to a computer behind the firewall, you must setup port forwarding.\nCheck out this support guide for help on\nport forwarding.",
+  "raw_file": "raw/support_knowledgebase_i-am-behind-a-firewall-can-i-use-no-ip-coms-service_835b7f5a8c.html"
+}

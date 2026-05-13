@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/can-i-upload-my-list-of-valid-email-recipients-for-backup-mxreflector",
+  "title": "Can I Upload Valid Email Recipients for Backup MX/Reflector?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:31:07.902845+00:00",
+  "text": "Can I Upload Valid Email Recipients for Backup MX/Reflector?\nLast updated: April 22, 2024\nYes, we highly encourage you to do so. Uploading your valid email recipients list allows us to block even more spam and unwanted email. This option to upload valid email recipients applies to both our Mail\nReflector\nand\nBackup\nMX products.\nNote:\nBy adding a recipient list our servers will only accept email for the specified users.\nTo Upload a Recipient List:\nLog into your No-IP.com account click \u201cMy Services > Email\u201d.\nClick \u201cConfigure\n\u201c\nnext to your mail service.\nClick the button to \u201cAdd Accounts\u201d. Paste a list of your valid accounts in the box.\nIf you\u2019re entering multiple accounts, put one per line.\nClick to save your list.\nAllow 5 to 10 minutes for the list to be sync\u2019d to our mail servers.\nNote:\nYou just need to enter the user and not the @domain.com portion of the address.",
+  "raw_file": "raw/support_knowledgebase_can-i-upload-my-list-of-valid-email-recipients-for-backup-mxreflector_3ad6602dc1.html"
+}

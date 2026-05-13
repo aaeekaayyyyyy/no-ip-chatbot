@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/does-no-ip-provide-encrypted-mail-transfer-ssl",
+  "title": "Does No-IP Provide Mail Transfer SSL Encryption?",
+  "category": "email",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:31:03.957046+00:00",
+  "text": "Does No-IP Provide Mail Transfer SSL Encryption?\nLast updated: October 29, 2014\nYes, No-IP offers all industry standard email submission encryptions.\nHere is the breakdown:\nOutlook and Outlook Express\n(implicit SSL clients)\nUse\nport 465\nand check the \u201cUse SSL Encryption\u201d check box.\nAll Other Modern Email Clients, STARTTLS Enabled\n(explicit SSL clients, e.g. Thunderbird, Mail.app, Evolution)\nUse\nport 3325\nor\nport 587\nand check the \u201cUse SSL Encryption\u201d check box.\nNeed further assistance? Call our\nsupport\nteam now.",
+  "raw_file": "raw/support_knowledgebase_does-no-ip-provide-encrypted-mail-transfer-ssl_de8f63a8d8.html"
+}

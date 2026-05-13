@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/how-do-i-change-my-dns-servers-to-point-to-no-ip-if-my-domain-is-registered-with-directnic",
+  "title": "How do I Change my DNS Servers to Point to No-IP if my Domain is Registered with DirectNIC?",
+  "category": "dns",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:18.781901+00:00",
+  "text": "How do I Change my DNS Servers to Point to No-IP if my Domain is Registered with DirectNIC?\nLast updated: April 25, 2022\nIf your domain is registered with Directnic and you want to use No-IP\u2019s Plus Managed DNS service, you\u2019ll just need to follow these simple steps in order to point the domain to our name servers.\nLogin to your Directnic account and click on the\nDomain Manager\nlink.\nClick on the \u201cChange Nameserver Information\u201d icon located to the right of your domain name, under the \u201cOptions\u201d heading.\nReplace the nameserver information listed with the name servers you received in your confirmation email from No-IP. If you only have room for two name servers, just use the first two from our list.\nClick on the \u201cModify\u201d button at the bottom of the page and you\u2019re done.\nNote:\nDNS server changes may take 24-48 hours to update or propagate throughout the Internet.\nDNS Servers:\nns1.no-ip.com\nns2.no-ip.com\nns3.no-ip.com\nns4.no-ip.com",
+  "raw_file": "raw/support_knowledgebase_how-do-i-change-my-dns-servers-to-point-to-no-ip-if-my-domain-is-registered-with-directnic_a82d335871.html"
+}

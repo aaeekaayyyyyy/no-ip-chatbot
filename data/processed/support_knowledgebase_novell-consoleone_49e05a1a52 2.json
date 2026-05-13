@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/novell-consoleone",
+  "title": "Novell ConsoleOne",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:06:44.761691+00:00",
+  "text": "Novell ConsoleOne\nLast updated: January 26, 2023\nGenerating a Certificate Signing Request (CSR) using Novell ConsoleOne\nPlease note, as of January 2011, all CSR\u2019s must be generated with a key length of 2048\nYou import a public key certificate after you have created a Certificate Signing Request (CSR) and\u00a0you\u2019ve obtained\u00a0the signed public key certificate to you.\nTo Create a CSR:\nLogin to the eDirectory tree as an administrator with the appropriate rights.\nStart \u201cConsoleOne.\u201d\nRight-click the container object that contains the server that will run your cryptography-enabled applications; then select \u201cNew Object.\u201d Click the \u201cSecurity\u201d tab, then \u201cCertificates.\u201d\nFrom the list box in the New Objects dialog box, double-click \u201cNDSPKI:Key Material.\u201d\nThis opens the Create a Server Certificate dialog box and the corresponding wizard that creates the Server Certificate object. For specific information on the dialog box or any of the wizard pages, click \u201cHelp.\u201d\nStill have questions? Contact No-IP\u2019s\nsupport\nteam now.",
+  "raw_file": "raw/support_knowledgebase_novell-consoleone_49e05a1a52.html"
+}

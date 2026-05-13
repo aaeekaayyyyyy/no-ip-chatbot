@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/setting-port-forward-asus-router",
+  "title": "How to Port Forward an ASUS Router",
+  "category": "routers-and-firewalls",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:29:25.918344+00:00",
+  "text": "How to Port Forward an ASUS Router\nLast updated: February 17, 2026\nPort forwarding allows external devices to securely connect to services running on your local network, such as cameras, game servers, or remote access tools. This guide walks you through enabling port forwarding on an ASUS router.\nWhat You\u2019ll Learn In This Guide\nWhat port forwarding does and when it\u2019s needed\nHow to access your ASUS router\u2019s admin interface\nWhere to find port forwarding settings in ASUS firmware\nHow to test your connection using a hostname and port\nCommon notes to avoid setup issues across devices\nPort Forwarding Setup on ASUS Routers\nStep 1:\nLogin to the ASUS router via the default gateway address.\nStep 2:\nClick on \u201cWAN\u201d under \u201cAdvanced Settings.\u201d\nStep 3:\nClick on \u201cVirtual Server/Port Forwarding.\u201d\nPlease Note:\nDepending on your firmware this page may differ.\nStep 4:\nClick on \u201cYes\u201d next to \u201cEnable Port Forwarding.\u201d Next, enter the Service Name, Port Range and Local IP. Then set the Protocol to \u201cBoth.\u201d\nStep 5:\nNext,\nclick \u201cAdd/Delete\u201d\u00a0and\u00a0then \u201cApply.\u201d\nYou should be able to connect to your device via a web browser. S\nimply enter your hostname followed by the port number into the address bar. For example http://hostname.ddns.net:8000.\nPlease Note:\nIf you are using a mobile application, you will simply need to use your hostname to connect. The application should already specify the port when attempting to connect.",
+  "raw_file": "raw/support_knowledgebase_setting-port-forward-asus-router_3c743bc4a3.html"
+}

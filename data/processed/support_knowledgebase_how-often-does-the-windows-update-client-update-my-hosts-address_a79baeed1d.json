@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/how-often-does-the-windows-update-client-update-my-hosts-address",
+  "title": "No-IP\u2019s Windows Update Client",
+  "category": "update-clients",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:41.206376+00:00",
+  "text": "No-IP\u2019s Windows Update Client\nLast updated: October 28, 2014\nHow much the Windows update client will update depends on how the client sees your connection. If it shows that it is updating with an Internal IP address, it checks your IP every 3 seconds to see if an update is needed. If it shows router/NAT/proxy, it checks your IP address every X minutes, where X can be configured in the Options screen and is defaulted to 5 minutes.\nStill have questions? Contact your\nsupport team\nfor additional assistance.",
+  "raw_file": "raw/support_knowledgebase_how-often-does-the-windows-update-client-update-my-hosts-address_a79baeed1d.html"
+}

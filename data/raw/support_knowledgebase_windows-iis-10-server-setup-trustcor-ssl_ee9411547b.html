@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en-US" prefix="og: http://ogp.me/ns#">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<link rel="profile" href="http://gmpg.org/xfn/11" />
+<link rel="pingback" href="https://www.noip.com/support/wordpress/xmlrpc.php" />
+
+<link rel="shortcut icon" href="https://www.noip.com/support/wp-content/themes/supportdesk/images/favicon.ico" />
+
+
+
+<!-- This site is optimized with the Yoast WordPress SEO plugin v1.5.3.2 - https://yoast.com/wordpress/plugins/seo/ -->
+<title>Creating a CSR for IIS on Windows | Support | No-IP Knowledge Base</title>
+<meta name="description" content="This is a guide that explains step-by-step how to create a CSR using MMC on IIS 10 and how to submit it with No-IP"/>
+<link rel="canonical" href="https://www.noip.com/support/knowledgebase/creating-csr-iis-10" />
+<meta property="og:locale" content="en_US" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="Creating a CSR for IIS on Windows - Support | No-IP Knowledge Base" />
+<meta property="og:description" content="This is a guide that explains step-by-step how to create a CSR using MMC on IIS 10 and how to submit it with No-IP" />
+<meta property="og:url" content="https://www.noip.com/support/knowledgebase/creating-csr-iis-10" />
+<meta property="og:site_name" content="Support | No-IP Knowledge Base" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Search_MMC.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/11/image22.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step2.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Screen-Shot-2023-04-13-at-11.39.36-AM.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Screen-Shot-2023-04-13-at-11.39.20-AM.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step2.4.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step3-1024x438.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step3.2.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step4.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Step5.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step6.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Step7.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step9.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step10.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Screen-Shot-2023-04-13-at-11.33.30-AM.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Screenshot-2023-10-26-at-11.59.17-AM-1024x661.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Screenshot-2023-10-26-at-12.02.33-PM-1024x727.png" />
+<meta property="og:image" content="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Screenshot-2023-10-26-at-12.54.11-PM-1024x119.png" />
+<!-- / Yoast WordPress SEO plugin. -->
+
+<link rel='stylesheet' id='rotatingtweets-css'  href='https://www.noip.com/support/wp-content/plugins/rotatingtweets/css/style.css?ver=3.9.1' type='text/css' media='all' />
+<link rel='stylesheet' id='theme-style-css'  href='https://www.noip.com/support/wp-content/themes/supportdesk/style.css?ver=3.9.1' type='text/css' media='all' />
+<style type='text/css'>
+ 
+				
+				a, 
+				a:visited, 
+				a:hover {
+					color: #8fbe00;
+				}
+				
+				button,
+				input[type='reset'],
+				input[type='submit'],
+				input[type='button'],
+				.pagination span,
+				.paging-navigation .nav-previous a:hover, 
+				.paging-navigation .nav-next a:hover, 
+				.pagination a:hover,
+				.widget_categories li span,
+				.bbp-login-form .bbp-submit-wrapper,
+				.bbp-pagination-links span,
+				.kb-category-list h3 span.count,
+				#page-header,
+				.st_faq .entry-title.active .action,
+				.st_faq .entry-title:hover .action {
+				background:#eaeaea;
+				}
+				.center {
+    text-align:center;
+}
+p.rtw_main {
+	margin-top: 0;
+}
+.system-status h4 {
+	color: #26c1d0 !important;
+}
+div#Share-networks2 ul {
+	margin-left: -12px;
+	float: left;
+	margin-bottom: 10px;
+}
+div.Share-logo2 {
+	display: none !important;
+}
+div#Share-bar2 {
+	margin-bottom: 40px;
+}
+				
+				
+</style>
+<link rel='stylesheet' id='theme-font-css'  href='https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700&#038;subset=latin,latin-ext' type='text/css' media='all' />
+<link rel='stylesheet' id='shortcodes-css'  href='https://www.noip.com/support/wp-content/themes/supportdesk/framework/shortcodes/shortcodes.css?ver=3.9.1' type='text/css' media='all' />
+<script type='text/javascript' src='https://www.noip.com/support/wordpress/wp-includes/js/jquery/jquery.js?ver=1.11.0'></script>
+<script type='text/javascript' src='https://www.noip.com/support/wordpress/wp-includes/js/jquery/jquery-migrate.min.js?ver=1.2.1'></script>
+<script type='text/javascript' src='https://www.noip.com/support/wp-content/plugins/rotatingtweets/js/jquery.cycle.all.min.js?ver=3.9.1'></script>
+<script type='text/javascript' src='https://www.noip.com/support/wp-content/plugins/rotatingtweets/js/rotating_tweet.js?ver=3.9.1'></script>
+<link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://www.noip.com/support/wordpress/xmlrpc.php?rsd" />
+<link rel="wlwmanifest" type="application/wlwmanifest+xml" href="https://www.noip.com/support/wordpress/wp-includes/wlwmanifest.xml" /> 
+<meta name="generator" content="WordPress 3.9.1" />
+<link rel='shortlink' href='https://www.noip.com/support/?p=6233' />
+<script type="text/javascript">
+    var GETSOCIAL_ID = "c69ee2";
+    var GETSOCIAL_LANG = "en";
+    (function() {
+    var po = document.createElement('script'); po.type = 'text/javascript'; po.async = true;
+    po.src = '//api.at.getsocial.io/widget/v1/gs_async.js?id='+GETSOCIAL_ID;
+    var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(po, s);
+    })();
+</script><meta name="title" value="Creating a CSR for IIS on Windows | Support | No-IP Knowledge BaseSupport | No-IP Knowledge Base" />
+<meta itemprop="name" value="Creating a CSR for IIS on Windows | Support | No-IP Knowledge BaseSupport | No-IP Knowledge Base" />
+<meta property="og:title" value="Creating a CSR for IIS on Windows | Support | No-IP Knowledge BaseSupport | No-IP Knowledge Base" />
+<!--[if lt IE 9]><script src="https://www.noip.com/support/wp-content/themes/supportdesk/js/html5.js"></script><![endif]--><!--[if (gte IE 6)&(lte IE 8)]><script src="https://www.noip.com/support/wp-content/themes/supportdesk/js/selectivizr-min.js"></script><![endif]--><!-- GOOGLE TRANSLATE -->
+<meta name="google-translate-customization" content="68d99b5dd94adcf8-8ed988bda350a97e-ge4215c1cbcd796f0-d"></meta>
+<!-- Chartbeat -->
+<script type="text/javascript">var _sf_startpt=(new Date()).getTime()</script>
+<!-- Google Analytics -->
+<script>
+(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function()
+{ (i[r].q=i[r].q||[]).push(arguments)}
+,i[r].l=1*new Date();a=s.createElement(o),
+m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+ga('create', 'UA-31174-1', 'noip.com');
+ga('send', 'pageview');
+</script>
+</head>
+<body class="single single-st_kb postid-6233">
+
+<!-- #primary-nav-mobile -->
+<nav id="primary-nav-mobile">
+<a class="menu-toggle" href="#"></a>
+<ul id="mobile-menu" class="clearfix"><li id="menu-item-31" class="menu-item menu-item-type-post_type menu-item-object-page menu-item-31"><a href="https://www.noip.com/support/">Support Home</a></li>
+<li id="menu-item-467" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-467"><a href="/support/faq/frequently-asked-questions/">FAQs</a></li>
+<li id="menu-item-29" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-29"><a href="/support/knowledgebase/">Knowledge Base</a>
+<ul class="sub-menu">
+	<li id="menu-item-985" class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-985"><a href="https://www.noip.com/support/knowledgebase/section/dns">DNS</a></li>
+	<li id="menu-item-988" class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-988"><a href="https://www.noip.com/support/knowledgebase/section/free-dynamic-dns">Free Dynamic DNS</a></li>
+	<li id="menu-item-989" class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-989"><a href="https://www.noip.com/support/knowledgebase/section/general">General</a></li>
+	<li id="menu-item-986" class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-986"><a href="https://www.noip.com/support/knowledgebase/section/domain-registration">Domain Registration</a></li>
+	<li id="menu-item-987" class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-987"><a href="https://www.noip.com/support/knowledgebase/section/email">Email</a></li>
+	<li id="menu-item-984" class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-984"><a href="https://www.noip.com/support/knowledgebase/section/billing-and-account">Billing &#038; Account</a></li>
+	<li id="menu-item-990" class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-990"><a href="https://www.noip.com/support/knowledgebase/section/routers-and-firewalls">Routers &#038; Firewalls</a></li>
+	<li id="menu-item-991" class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-991"><a href="https://www.noip.com/support/knowledgebase/section/server-monitoring">Server Monitoring</a></li>
+	<li id="menu-item-992" class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-992"><a href="https://www.noip.com/support/knowledgebase/section/servers-remote-access">Servers &#038; Remote Access</a></li>
+	<li id="menu-item-994" class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category current-st_kb-ancestor current-menu-parent current-st_kb-parent menu-item-has-children menu-item-994"><a href="https://www.noip.com/support/knowledgebase/section/ssl">SSL Certificates</a>
+	<ul class="sub-menu">
+		<li id="menu-item-995" class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-995"><a href="https://www.noip.com/support/knowledgebase/section/ssl/generating-a-csr">Generating a CSR</a></li>
+	</ul>
+</li>
+	<li id="menu-item-996" class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-996"><a href="https://www.noip.com/support/knowledgebase/section/tools">Tools</a></li>
+	<li id="menu-item-997" class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-997"><a href="https://www.noip.com/support/knowledgebase/section/troubleshooting">Troubleshooting</a></li>
+	<li id="menu-item-998" class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-998"><a href="https://www.noip.com/support/knowledgebase/section/dynamic-dns-update-clients">Update Clients</a></li>
+</ul>
+</li>
+<li id="menu-item-32" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32"><a href="https://www.noip.com/downloads">Download</a></li>
+</ul></nav>
+<!-- /#primary-nav-mobile -->
+
+<!-- Top Nav -->
+<div id="top-nav-wrap">
+
+	<div class="container clearfix">
+	
+		<ul id="topnav">
+			<li><a class="outline" href="https://www.noip.com/login/" rel="nofollow" role="button" data-toggle="modal">Log In</a></li>
+			<li><a class="contact" href="/contact/">Contact</a></li>
+			<li><a class="contact" href="/ticket/">Open a Ticket</a></li>
+			<li><a class="blog" href="/blog/">Blog</a></li>
+			<li><a class="home" href="/">No-IP.com</a></li>
+		</ul>
+		
+		<div class="top">Managed <span>DNS</span> Services</div>
+	
+	</div>
+
+</div>
+<!-- END Top Nav -->
+
+<!-- #header -->
+<header id="header" class="clearfix" role="banner">
+
+<div class="container">
+
+<div id="header-inner" class="clearfix">
+<!-- #logo -->
+  <div id="logo">
+      <a title="Support | No-IP Knowledge Base" href="https://www.noip.com/support">support <span>center</span></a>
+  </div>
+<!-- /#logo -->
+
+
+<!-- #primary-nav -->
+<nav id="primary-nav" role="navigation" class="clearfix">
+      <ul id="menu-nav" class="nav sf-menu clearfix"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-31"><a href="https://www.noip.com/support/">Support Home</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-467"><a href="/support/faq/frequently-asked-questions/">FAQs</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-29"><a href="/support/knowledgebase/">Knowledge Base</a>
+<ul class="sub-menu">
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-985"><a href="https://www.noip.com/support/knowledgebase/section/dns">DNS</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-988"><a href="https://www.noip.com/support/knowledgebase/section/free-dynamic-dns">Free Dynamic DNS</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-989"><a href="https://www.noip.com/support/knowledgebase/section/general">General</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-986"><a href="https://www.noip.com/support/knowledgebase/section/domain-registration">Domain Registration</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-987"><a href="https://www.noip.com/support/knowledgebase/section/email">Email</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-984"><a href="https://www.noip.com/support/knowledgebase/section/billing-and-account">Billing &#038; Account</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-990"><a href="https://www.noip.com/support/knowledgebase/section/routers-and-firewalls">Routers &#038; Firewalls</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-991"><a href="https://www.noip.com/support/knowledgebase/section/server-monitoring">Server Monitoring</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-992"><a href="https://www.noip.com/support/knowledgebase/section/servers-remote-access">Servers &#038; Remote Access</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category current-st_kb-ancestor current-menu-parent current-st_kb-parent menu-item-has-children menu-item-994"><a href="https://www.noip.com/support/knowledgebase/section/ssl">SSL Certificates</a>
+	<ul class="sub-menu">
+		<li class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-995"><a href="https://www.noip.com/support/knowledgebase/section/ssl/generating-a-csr">Generating a CSR</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-996"><a href="https://www.noip.com/support/knowledgebase/section/tools">Tools</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-997"><a href="https://www.noip.com/support/knowledgebase/section/troubleshooting">Troubleshooting</a></li>
+	<li class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-998"><a href="https://www.noip.com/support/knowledgebase/section/dynamic-dns-update-clients">Update Clients</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32"><a href="https://www.noip.com/downloads">Download</a></li>
+</ul>     </nav>
+<!-- #primary-nav -->
+
+
+</div>
+</div>
+</header>
+<!-- /#header -->
+
+
+
+<!-- #page-header -->
+<div id="page-header">
+<div class="container">
+
+<div class="searchbox-label">Knowledge Base</div>
+<!-- #live-search -->
+<div id="live-search">
+
+      <form role="search" method="get" id="searchform" class="clearfix" action="https://www.noip.com/support/" autocomplete="off">
+        <input type="text" onfocus="if (this.value == 'Search the knowledge base...') {this.value = '';}" onblur="if (this.value == '')  {this.value = 'Search the knowledge base...';}" value="Search the knowledge base..." name="s" id="s" />
+        <input type="hidden" name="post_type[]" value="Search" />
+      </form>
+
+</div>
+<!-- /#live-search -->
+
+</div>
+</div>
+<!-- #page-header -->
+
+<!-- #breadcrumbs -->
+<div id="page-subnav" class="clearfix">
+<div class="container">
+<div id="breadcrumbs"><a href="https://www.noip.com/support">Home</a><span class="sep">/</span><a href="https://www.noip.com/support/knowledgebase">Knowledge Base</a><span class="sep">/</span><a href="https://www.noip.com/support/knowledgebase/section/ssl">SSL Certificates</a></div></div>
+</div>
+<!-- /#breadcrumbs -->
+
+<!-- #primary -->
+<div id="primary" class="sidebar-right clearfix">
+<div class="container">
+  <!-- #content -->
+  <section id="content" role="main">
+    	    <article id="post-6233" class="post-6233 st_kb type-st_kb status-publish hentry clearfix" itemscope="" itemtype="http://schema.org/Article">
+
+
+<!-- .entry-header -->
+<div class="entry-header">
+      <h1 class="entry-title"  itemprop="headline">
+        Creating a CSR for IIS on Windows      </h1>
+	Last updated: April 14, 2025
+
+</div>
+<!-- /.entry-header -->
+
+<!-- .entry-content -->
+<div class="entry-content clearfix"  itemprop="articleBody">
+	<div class="getsocial gs-native-bar"></div><br/><p>By the end of this tutorial, you will have created your CRS for IIS.</p>
+<p>We will be generating the Certificate Signing Request (CSR) through the Microsoft Management Console (MMC) instead of directly from IIS to avoid exporting the private key. Please follow each step closely, a mistake may require you to start over.</p>
+<h2>Step 1: Launch the Microsoft Management Console (MMC)</h2>
+<p>In the search engine on the Windows toolbar, type &#8220;mmc&#8221; and launch the program.</p>
+<p><a href="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Search_MMC.png"><img class="alignnone wp-image-6241" title="mmc command" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Search_MMC.png" alt="Searching for “MMC” on the Windows menu" width="318" height="625" /></a></p>
+<h2>Step 2: Open “File” &gt; “Add/Remove Snap In…”</h2>
+<p>A window titled &#8220;Console&#8221; will open. In this window&#8217;s toolbar, select <strong>File</strong><i>,</i> then select the option <strong>Add/Remove Snap in&#8230;.</strong></p>
+<h2><a href="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/11/image22.png"><img class="alignnone wp-image-6331" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/11/image22.png" alt="The “File” menu opened in Microsoft Management Console" width="858" height="453" /></a></h2>
+<h2>Step 3: Add the “Certificates” Snap-In</h2>
+<p>On the Available snap-ins list, select <strong>Certificates</strong>, click <strong>Add</strong>, then <strong>OK</strong>.</p>
+<p><a href="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step2.png"><img class="alignnone wp-image-6243 size-full" title="snap in window" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step2.png" alt="The “Add or Remove Snap-Ins” menu in Microsoft Management Console" width="676" height="479" /></a></p>
+<h2>Step 4: Select “Computer Account”</h2>
+<p>This will prompt you with another window to select where your snap-in will always manage certificates. Select <strong>Computer account</strong> then <strong>Next</strong>.</p>
+<p><img class="alignnone wp-image-6239 size-full" title="snap in options" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Screen-Shot-2023-04-13-at-11.39.36-AM.png" alt="Menu for managing certificate in Microsoft Management Console" width="516" height="384" /></p>
+<h2>Step 5: Select “Local Computer”</h2>
+<p>Select <strong>Local computer</strong>, then <strong>Finish</strong></p>
+<p><img class="alignnone wp-image-6238 size-full" title="snap in management selection" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Screen-Shot-2023-04-13-at-11.39.20-AM.png" alt="Selecting “Local Computer” within the certificate management menu in Microsoft Management Console" width="516" height="383" /></p>
+<h2>Step 6: Confirm Addition of “Console Root”</h2>
+<p>Back in the Snap-ins window, check for &#8220;Certificates&#8221; under &#8220;Console Root&#8221; in the &#8220;selected snap-ins&#8221; list on the right. If it is there, click <strong>OK</strong>.</p>
+<p><img class="alignnone wp-image-6245 size-full" title="snap in with certificates" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step2.4.png" alt="step2.4" width="677" height="478" /></p>
+<h2>Step 7: Open “Console Root” &gt; “Certificates” &gt; “Personal”</h2>
+<p>Click on <strong>Certificates</strong> found under the &#8220;Console Root&#8221; Folder on the left panel. <span style="text-decoration: underline;">Right Click</span> on the <strong>Personal</strong> folder and navigate to: <i>All Tasks &gt; Advanced Operations &gt; Create Custom Request…</i>.</p>
+<p><img class="alignnone wp-image-6246" title="The menu for creating a custom request in Microsoft Management Console" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step3-1024x438.png" alt="The menu for creating a custom request in Microsoft Management Console" width="822" height="352" /></p>
+<p>The Certificate Enrollment wizard should appear. Click <strong>Next</strong> proceeding past the &#8220;Select Certificate Enrollment Policy&#8221; and &#8220;Custom Request&#8221; options without making changes.</p>
+<p><img class="alignnone wp-image-6247 size-full" title="certificate enrollment window" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step3.2.png" alt="The opening screen of the Certificate Enrollment Wizard in Microsoft Management Console" width="634" height="465" /></p>
+<h2>Step 8: Update “Certificate Information” in the Certificate Enrollment Wizard</h2>
+<p>Stop at the &#8220;Certificate information&#8221; section.</p>
+<p><img class="alignnone wp-image-6249 size-full" title="certificate information window" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step4.png" alt="The “Certificate Information” window in Microsoft Management Console’s Certificate Enrollment Wizard" width="633" height="469" /></p>
+<h2>Step 9: Add a Name and Description for Your Certificate</h2>
+<p>Click on the <strong>Details Carrot</strong>, then <strong>Properties</strong></p>
+<p><a href="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Step5.png"><img class="alignnone wp-image-6258 size-full" title="changing properties in a custom request" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Step5.png" alt="Accessing “Certificate Information” properties in Microsoft Management Console’s Certificate Enrollment Wizard" width="632" height="464" /></a></p>
+<p>In the &#8220;General&#8221; tab create a Friendly Name and a description. Their purpose is making it easier to managed your certificates. It has no effect on the functionality of the CSR or SSL, so add what will help you the most. Here is a suggestion: domainname-certificateauthority-expirationdate. When done, click <strong>Apply</strong>.</p>
+<p><img class="alignnone wp-image-6251 size-full" title="certificate properties window" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step6.png" alt="The “Certificate Properties” window in Microsoft Management Console" width="502" height="507" /></p>
+<h2>Step 10: Provide Name, Email, and Location Info</h2>
+<p>Select the &#8220;Subject&#8221; tab. Now you will need to select and add a value for each of the following attributes (Type:), then click <strong>Add</strong> after each one:</p>
+<ul>
+<li>Common Name – The domain your SSL is for.</li>
+<li>Email – Your email address.</li>
+<li>Organization – The name of your business.</li>
+<li>Organization Unit – Your team type. Such as IT, Marketing, Social</li>
+<li>Locality – Your city.</li>
+<li>State – The state where your business resides.</li>
+<li>Country – The primary country your business operates in.</li>
+</ul>
+<p><img class="alignnone wp-image-6252 size-full" title="certificate properties subject tab" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Step7.png" alt="Selecting a country in the “Certificate Properties” window in Microsoft Management Console" width="503" height="511" /></p>
+<div class="st-alert st-alert- "><strong>If you&#8217;re creating a CSR with Subject Alternative Names (SANs) the option to do so is on this window.</strong></p>
+<ul>
+<li>If you own a single domain SSL certificate like our No-IP Vital Encrypt certificate, Rapid, or Geotrust SSLs, and you need SSL coverage on both the root domain (yourdomain.com) and www.yourdomain.com you will need to select &#8220;DNS&#8221; in the Alternative name section and add both yourdomain.com and www.yourdomain.com as a separate DNS value.</li>
+<li>If you own a Wildcard certificate. For the SSL to cover your root domain along with its sub-domains, you will follow the same steps, except you will only enter your root domain as an Alternative name. (Your common name on the subject tab should be *.yourdomain.com)</div></li>
+</ul>
+<h2>Step 11: Select “Private Key” Size 2048</h2>
+<p>In the Private Key tab, select <strong>2048</strong> in the &#8220;Key Size&#8221; dropdown. Select the option <strong>Make private key exportable</strong>. Now select <strong>sha256</strong> in the “Select Hash Algorithm” dropdown. Click <strong>Apply</strong> then <strong>OK</strong>.</p>
+<p><img class="alignnone wp-image-6253 size-full" title="certificate properties private key tab" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step9.png" alt="Selecting key size in Microsoft Management Console’s “Certificate Properties” menu." width="502" height="508" /></p>
+<h2>Step 11: Save Your CSR</h2>
+<p>You will be taken back to the &#8220;Certificate Information&#8221; window. Click <strong>Next</strong> and you will be asked where to save your CSR on your computer. Click <strong>Browse</strong> and choose somewhere easy to navigate to save it.</p>
+<p><img class="alignnone wp-image-6255 size-full" title="saving offline request" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/step10.png" alt="The file naming window within Microsoft Management Console’s “Certificate Properties” menu." width="630" height="467" /></p>
+<h2>Step 11: Copy Your Stored CSR</h2>
+<p>Navigate to where you stored your CSR and open the file in notepad. <strong>Copy all of –Begin New Certificate Request– down to –End New Certificate Request–.</strong></p>
+<p><img class="alignnone wp-image-6259 size-full" title="csr example" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Screen-Shot-2023-04-13-at-11.33.30-AM.png" alt="A CSR opened as a Notepad document" width="521" height="382" /></p>
+<h2>Step 12: Add Your CSR to Your SSL Certificates Page</h2>
+<p>Paste the entire CSR text you copied in your No-IP.com account on the <a href="https://my.noip.com/my-services/ssl-certificates">SSL Certificates page</a> and click <strong>Decode</strong>.</p>
+<p><b>Note: </b>If you’re not using No-IP, these final steps may look different.</p>
+<p><a href="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Screenshot-2023-10-26-at-11.59.17-AM.png"><img class="alignnone wp-image-6260" title="noip csr submission modal" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Screenshot-2023-10-26-at-11.59.17-AM-1024x661.png" alt="The “Add CSR” page in No-IP’s DNS platform" width="627" height="405" /></a></p>
+<div class="st-alert st-alert-info ">If you get an error here there was an issue with the CSR you created and you will have to create a new one. Look up the error on our <a href="https://www.noip.com/support/knowledgebase/troubleshooting-csr-errors">CSR troubleshooting guide</a>, and correct the error when creating a new CSR.</div>
+<h2>Step 12: Provide SSL Contact Information</h2>
+<p>Finally, complete the SSL Contact Information form and click <strong>Confirm</strong>.</p>
+<p><img class="alignnone wp-image-6261" title="noip ssl contact information entry" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Screenshot-2023-10-26-at-12.02.33-PM-1024x727.png" alt="The SSL Contact Information form in No-IP’s DNS platform." width="563" height="400" /></p>
+<p>If No-IP manages your DNS, you only need to wait for your SSL Certificate to get verified. If your DNS is managed elsewhere, you&#8217;ll need to <a href="https://www.noip.com/support/knowledgebase/create-txt-record-for-ssl-verification">add a TXT record to validate your domain</a>. Typically, this takes under an hour but can take upwards of 24 hours to complete.</p>
+<h2>How to Receive Your Completed SSL Certificate</h2>
+<p>Once verified, you can receive your certificate from the <a style="color: #0f3647;" href="https://my.noip.com/my-services/ssl-certificates">SSL Certificates</a> page in your No-IP.com account using the <strong>Certificates Actions</strong> dropdown and <strong>Download</strong> option to the right of your SSL certificate.</p>
+<p><img class="alignnone wp-image-6263 size-large" title="certificate download example" src="https://dc9wlm4wphap8.cloudfront.net/support/wp-content/uploads/2023/10/Screenshot-2023-10-26-at-12.54.11-PM-1024x119.png" alt="SSL Download option in No-IP UI" width="700" height="81" /></p>
+<p>Once it&#8217;s downloaded, the SSL is ready for <a href="https://www.noip.com/support/knowledgebase/iis-10-ssl-installation">installation</a> on your server.</p>
+	 
+    </div>
+<!-- ./entry-content -->
+
+</article>
+
+				<script type="application/ld+json">
+			{
+			"@context": "https://schema.org",
+			"@type": "Article",
+			"headline": "Creating a CSR for IIS on Windows",
+			"image": "//d2qr50rz2oof04.cloudfront.net/assets/img/logo/logo-bug.png",
+			"datePublished": "October 30, 2023",
+			"dateModified": "April 14, 2025",
+			"author":{
+					"@type": "Organization",
+					"name": "No-IP",
+					"url": "https://noip.com/"
+				  },
+			  "publisher": {
+				"@type": "Organization",
+				"name": "No-IP",
+				"url": "https://www.noip.com",
+				"logo": {
+				  "@type": "ImageObject",
+				  "url": "https://d2qr50rz2oof04.cloudfront.net/assets/img/logo/logo-grey_@2x.png"
+				}
+			  },
+  			"inLanguage": "en",
+			"keywords":[ "SSL Certificates"],
+						}
+		</script>
+
+</section>
+<!-- #content -->
+
+<!-- #sidebar -->
+<aside id="sidebar" role="complementary">
+
+<div id="text-7" class="widget widget_text clearfix"><h4 class="widget-title">Create a Free Account</h4>			<div class="textwidget"><a class="st-btn  st-btn-green st-btn- st-btn-large" href="/sign-up" onclick="ga('send', 'event', 'sign-up-link', 'submit', 'knowledgebase-link');" style="border:0; color:#fff;">Sign Up</a></div>
+		</div>              <div id="rotatingtweets_widget-3" class="system-status widget widget_rotatingtweets_widget clearfix"><h4 class="widget-title">System Status</h4>
+<div class='rotatingtweets rotatingtweets_format_1' id='rotatingtweets_5000_fade_69e991f93cefb'>
+<!-- Twitter error: 32 - Could not authenticate you. -->
+	<div class = 'rotatingtweet'>
+	<div class='rtw_info'>
+		<div class='rtw_twitter_icon'><img src='https://www.noip.com/support/wp-content/plugins/rotatingtweets/images/twitter-bird-16x16.png' width='16' height='16' alt='Twitter' /></div>
+		<div class='rtw_icon'><a href='https://twitter.com/intent/user?user_id=394148437' title='No-IP Network Status' lang='en'><img src='https://pbs.twimg.com/profile_images/378800000539840425/a46cc148ec70cf4d2b9dd6ee425188e4_normal.png' alt='No-IP Network Status' /></a></div>
+		<div class='rtw_name'><a href='https://twitter.com/intent/user?user_id=394148437' title='No-IP Network Status' lang='en'>No-IP Network Status</a></div>
+		<div class='rtw_id'><a href='https://twitter.com/intent/user?user_id=394148437' title='No-IP Network Status' lang='en'>@NoIPStatus</a></div>
+	</div>
+	<p class='rtw_main'>Completed: The scheduled maintenance has been completed. <a href='https://t.co/nLAUw6MONt' title='https://stspg.io/y11rmxtfkxgg?u=gj79z37q91ck'>stspg.io/y11rmxtfkxgg?u…</a></p>
+	<div class='rtw_meta'><div class='rtw_intents'>
+			<a href='https://twitter.com/intent/tweet?in_reply_to=1659265179497164801' title='reply' lang='en'><img src='https://www.noip.com/support/wp-content/plugins/rotatingtweets/images/reply.png' width='16' height='16' alt='reply' /></a>
+			<a href='https://twitter.com/intent/retweet?tweet_id=1659265179497164801' title='retweet' lang='en'><img src='https://www.noip.com/support/wp-content/plugins/rotatingtweets/images/retweet.png' width='16' height='16' alt='retweet' /></a>
+			<a href='https://twitter.com/intent/favorite?tweet_id=1659265179497164801' title='favorite' lang='en'><img src='https://www.noip.com/support/wp-content/plugins/rotatingtweets/images/favorite.png' width='16' height='16' alt='favorite' /></a></div>
+	<div class='rtw_timestamp'><a  href="https://twitter.com/twitterapi/status/1659265179497164801">11:30 am &middot; May 18, 2023</a></div>
+</div></div>
+</div></div>        <div id="nav_menu-4" class="widget widget_nav_menu clearfix"><h4 class="widget-title">Helpful Links</h4><div class="menu-common-problems-container"><ul id="menu-common-problems" class="menu"><li id="menu-item-357" class="menu-item menu-item-type-post_type menu-item-object-st_kb menu-item-357"><a href="https://www.noip.com/support/knowledgebase/getting-started-with-no-ip-com">Getting Started</a></li>
+<li id="menu-item-93" class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-93"><a href="https://www.noip.com/support/knowledgebase/section/tools">Tools</a></li>
+<li id="menu-item-296" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-296"><a href="/ticket/">Open a Ticket</a></li>
+<li id="menu-item-1222" class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1222"><a href="/company/contact-us/">Contact</a></li>
+</ul></div></div><div id="st_blog_widget-2" class="widget st_blog_widget clearfix"> 
+        <h4 class="widget-title">Latest News</h4>                            
+                <ul class="clearfix">
+                
+					                                        
+                    
+                </ul>
+		
+		</div><div id="st_kb_articles_widget-3" class="widget st_kb_articles_widget clearfix"> 
+        <h4 class="widget-title">Knowledge Base Articles</h4>                            
+                <ul class="clearfix">
+                
+					                    <li><a href="https://www.noip.com/support/knowledgebase/apache-mod-ssl" rel="bookmark">Generating a Certificate Signing Request (CSR) Using Apache Mod SSL</a></li>
+                                        <li><a href="https://www.noip.com/support/knowledgebase/can-i-temporarily-disable-monitoring-while-i-fix-my-server" rel="bookmark">Can I Temporarily Disable Monitoring while I Fix my Server?</a></li>
+                                        <li><a href="https://www.noip.com/support/knowledgebase/i-just-got-a-notice-about-my-service-what-do-the-different-states-mean" rel="bookmark">Notice About Monitor Service: What do the Different States Mean?</a></li>
+                                        <li><a href="https://www.noip.com/support/knowledgebase/my-domain-is-in-the-redemption-period-what-does-that-mean" rel="bookmark">My Domain is in the Redemption Period, What is This?</a></li>
+                                        <li><a href="https://www.noip.com/support/knowledgebase/what-does-auth-code-incorrect-or-not-supplied-mean" rel="bookmark">What Does &quot;Auth Code Incorrect or Not Supplied&quot; Mean?</a></li>
+                                        <li><a href="https://www.noip.com/support/knowledgebase/how-long-until-the-domain-i-just-registered-will-become-active" rel="bookmark">How Long Until the Domain I just Registered is Active?</a></li>
+                                        <li><a href="https://www.noip.com/support/knowledgebase/what-does-the-response-current-registrar-of-record-denied-transfer-mean" rel="bookmark">Current Registrar of Record Denied Transfer</a></li>
+                                        
+                    
+                </ul>
+		
+		</div><div id="st_kb_categories_widget-2" class="widget st_kb_categories_widget clearfix"> 
+        <h4 class="widget-title">Categories</h4>                  <ul>          
+               	<li class="cat-item cat-item-14"><a href="https://www.noip.com/support/knowledgebase/section/billing-and-account" title="View all posts filed under Billing &amp; Account">Billing &amp; Account</a>
+</li>
+	<li class="cat-item cat-item-8"><a href="https://www.noip.com/support/knowledgebase/section/dns" title="View all posts filed under DNS">DNS</a>
+</li>
+	<li class="cat-item cat-item-10"><a href="https://www.noip.com/support/knowledgebase/section/domain-registration" title="View all posts filed under Domain Registration">Domain Registration</a>
+</li>
+	<li class="cat-item cat-item-9"><a href="https://www.noip.com/support/knowledgebase/section/email" title="View all posts filed under Email">Email</a>
+</li>
+	<li class="cat-item cat-item-18"><a href="https://www.noip.com/support/knowledgebase/section/free-dynamic-dns" title="View all posts filed under Free Dynamic DNS">Free Dynamic DNS</a>
+</li>
+	<li class="cat-item cat-item-19"><a href="https://www.noip.com/support/knowledgebase/section/general" title="View all posts filed under General">General</a>
+</li>
+	<li class="cat-item cat-item-29"><a href="https://www.noip.com/support/knowledgebase/section/ssl/generating-a-csr" title="View all posts filed under Generating a CSR">Generating a CSR</a>
+</li>
+	<li class="cat-item cat-item-43"><a href="https://www.noip.com/support/knowledgebase/section/managed-dns" title="View all posts filed under Managed DNS">Managed DNS</a>
+</li>
+	<li class="cat-item cat-item-36"><a href="https://www.noip.com/support/knowledgebase/section/my-no-ip" title="View all posts filed under My No-IP">My No-IP</a>
+</li>
+	<li class="cat-item cat-item-41"><a href="https://www.noip.com/support/knowledgebase/section/routers-and-firewalls/port-forwarding" title="View all posts filed under Port Forwarding">Port Forwarding</a>
+</li>
+	<li class="cat-item cat-item-11"><a href="https://www.noip.com/support/knowledgebase/section/routers-and-firewalls" title="View all posts filed under Routers &amp; Firewalls">Routers &amp; Firewalls</a>
+</li>
+	<li class="cat-item cat-item-16"><a href="https://www.noip.com/support/knowledgebase/section/server-monitoring" title="View all posts filed under Server Monitoring">Server Monitoring</a>
+</li>
+	<li class="cat-item cat-item-13"><a href="https://www.noip.com/support/knowledgebase/section/servers-remote-access" title="View all posts filed under Servers &amp; Remote Access">Servers &amp; Remote Access</a>
+</li>
+	<li class="cat-item cat-item-42"><a href="https://www.noip.com/support/knowledgebase/section/general/service-configuration" title="View all posts filed under Service Configuration">Service Configuration</a>
+</li>
+	<li class="cat-item cat-item-34"><a href="https://www.noip.com/support/knowledgebase/section/ssl" title="View all posts filed under SSL Certificates">SSL Certificates</a>
+</li>
+	<li class="cat-item cat-item-37"><a href="https://www.noip.com/support/knowledgebase/section/sqotd" title="Support Question of the Day Videos">Support Question of the Day</a>
+</li>
+	<li class="cat-item cat-item-7"><a href="https://www.noip.com/support/knowledgebase/section/tools" title="View all posts filed under Tools">Tools</a>
+</li>
+	<li class="cat-item cat-item-5"><a href="https://www.noip.com/support/knowledgebase/section/troubleshooting" title="View all posts filed under Troubleshooting">Troubleshooting</a>
+</li>
+	<li class="cat-item cat-item-15"><a href="https://www.noip.com/support/knowledgebase/section/dynamic-dns-update-clients" title="View all posts filed under Update Clients">Update Clients</a>
+</li>
+	<li class="cat-item cat-item-38"><a href="https://www.noip.com/support/knowledgebase/section/videos" title="View all posts filed under Videos">Videos</a>
+</li>
+		</ul>
+		</div>
+</aside>
+<!-- /#sidebar -->
+
+</div>
+</div>
+<!-- /#primary -->
+
+<!-- #footer-bottom -->
+<footer id="footer" class="clearfix">
+
+
+<div id="footer-widgets" class="clearfix">
+    <div class="container">
+        <div class="row">
+        	<div id="text-2" class="column col-fourth widget widget_text"><h4 class="widget-title"><span>Report Abuse</span></h4>			<div class="textwidget"><p>If you believe the actions of one of our users violates our Terms of Service, please inform us immediately at:</p>
+<p><a class="st-btn  st-btn-green st-btn-" href="mailto:abuse@no-ip.com">abuse@no-ip.com</a></p>
+</div>
+		</div><div id="text-4" class="column col-fourth widget widget_text"><h4 class="widget-title"><span>Contact Support</span></h4>			<div class="textwidget"><p>+1 775.853.1883<br />
++1 877.367.6647 (inside the US)<br />
++1 775.853.1886 (fax)</p>
+<p>Monday-Friday<br />6:30am - 5:30pm PT</p></div>
+		</div><div id="nav_menu-3" class="column col-fourth widget widget_nav_menu"><h4 class="widget-title"><span>Helpful Links</span></h4><div class="menu-common-problems-container"><ul id="menu-common-problems-1" class="menu"><li class="menu-item menu-item-type-post_type menu-item-object-st_kb menu-item-357"><a href="https://www.noip.com/support/knowledgebase/getting-started-with-no-ip-com">Getting Started</a></li>
+<li class="menu-item menu-item-type-taxonomy menu-item-object-st_kb_category menu-item-93"><a href="https://www.noip.com/support/knowledgebase/section/tools">Tools</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-296"><a href="/ticket/">Open a Ticket</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1222"><a href="/company/contact-us/">Contact</a></li>
+</ul></div></div><div id="text-5" class="column col-fourth widget widget_text"><h4 class="widget-title"><span>Get Connected</span></h4>			<div class="textwidget"><ul id="social-icons">
+
+<li id="twitter"><a href="https://twitter.com/noipcom" target="_blank"></a></li>
+<li id="facebook"><a href="https://www.facebook.com/noipdns" target="_blank"></a></li>
+<li id="rss"><a href="https://www.noip.com/support/knowledgebase/feed" target="_blank"></a></li>
+<li id="youtube"><a href="http://www.youtube.com/noipddns" target="_blank"></a></li>
+
+</ul>
+
+<!-- Social Links -->
+				<div id="social-links">
+				
+					<!-- facebook -->
+					<div id="fb-root"></div>
+					<script>(function(d, s, id) {
+					  var js, fjs = d.getElementsByTagName(s)[0];
+					  if (d.getElementById(id)) return;
+					  js = d.createElement(s); js.id = id;
+					  js.src = "//connect.facebook.net/en_US/all.js#xfbml=1";
+					  fjs.parentNode.insertBefore(js, fjs);
+					}(document, 'script', 'facebook-jssdk'));</script>
+					<div class="fb-like" data-href="http://www.facebook.com/noipdns" data-send="false" data-layout="button_count" data-width="100" data-show-faces="false" onClick="_gaq.push(['_trackEvent', 'downloads-page', 'follow-modal', 'facebook']);"></div>
+					
+					<!-- Twitter -->
+					<a href="http://twitter.com/NoIPcom" class="twitter-follow-button" data-dnt="true" data-show-screen-name="false" onClick="_gaq.push(['_trackEvent', 'downloads-page', 'follow-modal', 'twitter']);">Follow No-IP</a>
+					<script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+				
+				</div>
+				<!-- END Social Links -->
+<br /><br />
+<h3>Translate</h3>
+<!-- GOOGLE TRANSLATE -->
+		
+		<div id="google_translate_element"></div>
+		
+		<script type="text/javascript">
+		function googleTranslateElementInit() {
+		  new google.translate.TranslateElement({pageLanguage: 'en', layout: google.translate.TranslateElement.InlineLayout.SIMPLE, gaTrack: true, gaId: 'UA-31174-1'}, 'google_translate_element');
+		}
+		</script>
+		
+		<script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script></div>
+		</div>        </div>
+    </div>
+</div>
+
+
+<div id="footer-bottom" class="clearfix">
+<div class="container">
+    <small id="copyright" role="contentinfo">© 2020 No-IP.com • All Rights Reserved</small>
+  
+
+    <nav id="footer-nav" role="navigation">
+    <ul id="menu-nav-1" class="nav-footer clearfix"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-31"><a href="https://www.noip.com/support/">Support Home</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-467"><a href="/support/faq/frequently-asked-questions/">FAQs</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-29"><a href="/support/knowledgebase/">Knowledge Base</a></li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-32"><a href="https://www.noip.com/downloads">Download</a></li>
+</ul>  </nav>
+  </div>
+</div>
+
+</footer> 
+<!-- /#footer-bottom -->
+
+
+   		<script type="text/javascript">
+		jQuery(document).ready(function() {
+		jQuery('#live-search #s').liveSearch({url: 'https://www.noip.com/support/?ajax=on&post_type=st_kb,st_faq&s='});
+		});
+		</script>
+	<script type='text/javascript' src='https://www.noip.com/support/wp-content/themes/supportdesk/js/functions.js?ver=3.9.1'></script>
+<script type='text/javascript' src='https://www.noip.com/support/wp-content/themes/supportdesk/js/jquery.livesearch.js?ver=3.9.1'></script>
+<script type='text/javascript' src='https://www.noip.com/support/wp-content/themes/supportdesk/framework/shortcodes/shortcodes.js?ver=3.9.1'></script>
+<script type="text/javascript">
+jQuery(function($) {
+        $.ajax({
+            url: '/members/support-header.php',
+            data: {
+                page: 'support'
+            },
+            method: 'post',
+            success: function(response) {
+                $.each(response.updates, function(index, update) {
+                    switch (update.type) {
+                        case 'prepend':
+                            $(update.selector).prepend(update.html);
+                            break;
+                        case 'append':
+                            $(update.selector).append(update.html);
+                            break;
+                        case 'attr':
+                            $(update.selector).attr(update.attr, update.value);
+                            break;
+                        case 'replace':
+                            $(update.selector).html(update.html);
+                            break;
+                    }
+                });
+            },
+            dataType: 'json'
+        });
+});
+</script>
+</body>
+</html>

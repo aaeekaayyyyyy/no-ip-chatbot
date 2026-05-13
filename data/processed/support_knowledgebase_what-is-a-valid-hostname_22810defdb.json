@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-is-a-valid-hostname",
+  "title": "What are the Rules for a Valid Hostname?",
+  "category": "dns",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:22.012650+00:00",
+  "text": "What are the Rules for a Valid Hostname?\nLast updated: June 10, 2025\nHostnames have specific rules on what is or isn\u2019t valid.\u00a0A valid hostname\u00a0only consists of letters, numbers, and the special character \u2013 (dash).\nHere\u2019s an example of a valid hostname:\nserver-01.no-ip.com\nGeneral\u00a0Hostname Guidelines\nA valid hostname must be between 1 and 63 characters per label. A label\u00a0are the sections between periods.\nA full hostname cannot be more than 253 characters long.\nLabels cannot\u00a0begin or end with a dash.\nYou cannot have more than one dash\u00a0per label.\nNo spaces can be included.\nValid No-IP Hostnames\nWhat constitutes a valid hostname for No-IP is a little different.\nThey can contain the letters\u00a0a-z, numbers 0-9, and the special character \u2013 (dash).\nNo-IP Free hostnames\u00a0labels are limited to 19 characters.\nPlus Managed DNS, Enhanced DNS, and Pro Dynamic DNS\u00a0labels can be up to 49 characters in length.\nLabels cannot begin or end with a dash.\nYou cannot have more than one dash within a\u00a0label.\nNo spaces can be included.",
+  "raw_file": "raw/support_knowledgebase_what-is-a-valid-hostname_22810defdb.html"
+}

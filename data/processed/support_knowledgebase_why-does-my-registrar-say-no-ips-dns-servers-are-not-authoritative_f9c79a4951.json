@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/why-does-my-registrar-say-no-ips-dns-servers-are-not-authoritative",
+  "title": "My Registrar Says No-IP\u2019s DNS Servers are Not Authoritative?",
+  "category": "dns",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:20.112375+00:00",
+  "text": "My Registrar Says No-IP\u2019s DNS Servers are Not Authoritative?\nLast updated: October 5, 2022\nSome domain name registrars verify that DNS zone information is available on the new nameserver you are switching to before they will update the nameserver records.\nIf you have just recently activated your No-IP\nPlus\nor No-IP\nSquared\ndomain, it can take up to 2 hours to become live on all of our DNS server nodes.\nYou should try processing the nameserver changes after this time period has passed to see if you still get a not authoritative notification. Some registrars including .de, .br, and .au registrars enforce this type of policy.",
+  "raw_file": "raw/support_knowledgebase_why-does-my-registrar-say-no-ips-dns-servers-are-not-authoritative_f9c79a4951.html"
+}

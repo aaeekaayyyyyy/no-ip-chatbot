@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/add-mx-record",
+  "title": "How To Add An MX Record",
+  "category": "email",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:28:03.300442+00:00",
+  "text": "How To Add An MX Record\nLast updated: September 18, 2025\nDefining MX Records\nMX Records are one of the many\ntypes of DNS records\n. They specify which mail server should receive email for your domain.\nMail servers use MX Records to identify the right destination for incoming emails. Your MX record should point to your mail server or to a mail service accepting mail on your behalf (\nlike our Mail Reflector or Managed Mail service!\n).\nHow to Add an MX Record\nRegardless of what email service you have, here is how you add an MX record to your domain. These steps will look a little different if you do not use No-IP\u2019s DNS management platform, but the same general instructions will still apply.\nStep 1: Log In to Your DNS Platform\nFirst,\nlog in to your No-IP Account\n.\nStep 2: Find Your DNS Records\nNow, click on\nManaged DNS\non the left side of the page and then click on\nDNS Records\n:\nStep 3: Select Your Domain\nThis should load your DNS records on the right side of the page. After that click on\nAdd Record\nfor your domain. That should open the following options.\nStep 4: Add the MX Record\nUnder the \u201cType\u201d dropdown, select\nMX\n. Then enter the data for your MX record. Below is some example data. Click\nCreate\nwhen finished.\nAdditional Info on Priority Levels\nPlease note that the MX Priority value indicates the order in which different mail servers should be used. The server with the lowest number will receive emails first. If that mail server is unreachable, the email will try the next available server in the next lowest priority.",
+  "raw_file": "raw/support_knowledgebase_add-mx-record_6fd010ccb0.html"
+}

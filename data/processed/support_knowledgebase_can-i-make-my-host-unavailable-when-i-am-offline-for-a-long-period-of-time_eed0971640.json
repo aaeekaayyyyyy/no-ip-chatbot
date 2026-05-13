@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/can-i-make-my-host-unavailable-when-i-am-offline-for-a-long-period-of-time",
+  "title": "Can I make my host unavailable when I am offline for a long period of time?",
+  "category": "dns",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:22.642040+00:00",
+  "text": "Can I make my host unavailable when I am offline for a long period of time?\nLast updated: May 2, 2022\nYou can use the IP address 127.0.0.1 to make your host inaccessible to other users on the Internet. This is useful if you will be going offline for an extended period of time. If someone else gets assigned your old IP address, your users will not be directed to your expired IP address.\nAlternatively, if you have Plus or Enhanced you\u00a0can my modify your hostname on the DNS Records page to\u00a0use our Offline Options feature.\u00a0 If you have your own domain with Plus you can use our\nparking feature\n.",
+  "raw_file": "raw/support_knowledgebase_can-i-make-my-host-unavailable-when-i-am-offline-for-a-long-period-of-time_eed0971640.html"
+}

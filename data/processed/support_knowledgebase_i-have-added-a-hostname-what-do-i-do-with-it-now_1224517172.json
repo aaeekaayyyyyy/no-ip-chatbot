@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/i-have-added-a-hostname-what-do-i-do-with-it-now",
+  "title": "What Do I Do Once I Add a Hostname?",
+  "category": "general",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:28:36.726809+00:00",
+  "text": "What Do I Do Once I Add a Hostname?\nLast updated: April 11, 2024\nIf you haven\u2019t\u00a0configured\u00a0DDNS yet:\nYou will need to set up a method of sending us IP updates from your network. You can either use DDNS settings in a device that supports it or by always running our DUC on the network.\nIf you\u2019re setting up DDNS on a device that supports it: https://www.noip.com/support/knowledgebase/how-to-configure-ddns-in-router/\nIf you want to run the DUC on windows: https://www.noip.com/support/knowledgebase/installing-the-windows-4-x-dynamic-update-client-duc/\nHere is a guide on the port forwarding that you will need to do after you set up those updates so you can view your device remotely: https://www.noip.com/support/knowledgebase/general-port-forwarding-guide/\nOnce you have that configured, you can have easy access to any device/machine within your network.\nWhat you can connect to is limitless. You can now run any network based services like game servers, telnet/ssh/ftp and web services. You can connect to a computer remotely and even connect to a programmable thermostat if it has that capability. The options are endless!\nMany free servers can be downloaded from\ndownload.com",
+  "raw_file": "raw/support_knowledgebase_i-have-added-a-hostname-what-do-i-do-with-it-now_1224517172.html"
+}

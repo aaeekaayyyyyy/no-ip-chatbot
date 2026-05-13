@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-does-the-response-current-registrar-of-record-denied-transfer-mean",
+  "title": "Current Registrar of Record Denied Transfer",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:23:09.225587+00:00",
+  "text": "Current Registrar of Record Denied Transfer\nLast updated: April 22, 2024\nThis means that your current registrar of record has denied transfer of your domain for reasons unknown to No-IP.com. You will need to contact\u00a0your current registrar\u00a0for details on the denial. This response is usually because the domain has been registered within the past 30 days, or is within 30 days of its expiration date.\nDid this answer your question? If not please contact our\nsupport\nteam for additional assistance.",
+  "raw_file": "raw/support_knowledgebase_what-does-the-response-current-registrar-of-record-denied-transfer-mean_99bd6e9dd1.html"
+}

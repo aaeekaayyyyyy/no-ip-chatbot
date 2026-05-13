@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/want-to-make-or-write-your-own-update-client",
+  "title": "Want to make or write your own update client?",
+  "category": "update-clients",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:29:03.553043+00:00",
+  "text": "Want to make or write your own update client?\nLast updated: October 24, 2022\nYou can\u00a0create your own update client\u00a0using our update protocol. Please view the steps on the\nintegrate\npage.\nYou definitely don\u2019t have to build your own, we currently have an update client for Windows, Mac and Linux. You can download our update client from\nhere\n.",
+  "raw_file": "raw/support_knowledgebase_want-to-make-or-write-your-own-update-client_cc69224777.html"
+}

@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/trace-route-guide",
+  "title": "How to Traceroute on Windows, Mac, or Linux",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:05:39.060143+00:00",
+  "text": "How to Traceroute on Windows, Mac, or Linux\nLast updated: March 5, 2025\nHow to Run a Traceroute on Windows, MAC or Linux\nTraceroute shows you the route (path) that was used to connect you to the IP address or hostname. It\u2019s typically used to diagnose server connection issues, identify routing problems, or verify that your\nDDNS\nhostname resolves correctly and is accessible.\nWindows\nYou can perform a traceRoute in Windows Vista, Windows 7 and above by opening the\n\u201cStart\u201d\nmenu to find the search field.\nType in\n\u201cCMD\u201d\nand press enter.\nCommand prompt should display a black box in which you can type the command\n\u201ctracert domain.com\u201d.\nReplace domain.com with your domain name or IP address.\nMac\nTo perform a traceroute\u00a0 in Mac you need to open Terminal.\nYou can open Terminal by going to\n\u201cApplications\u201d\nin finder, then\n\u201cUtilities\u201d\nand double clicking on\n\u201cTerminal\u201d\n.\nOnce open, type in\n\u201ctraceroute domain.com\u201d\nreplacing domain.com with your domain name or IP address.\nLinux\nTo perform a traceroute\u00a0 in Linux, open Terminal and type in\n\u201ctraceroute domain.com\u201d\nreplacing domain.com with your domain name or IP address.\nIf you do not have traceroute installed, you may need to install it. For example in Ubuntu the command to install traceroute\u00a0 is \u201csudo apt-get install traceroute\u201d.\nDid this answer your question? If not,\nplease contact our support team\nfor more information!",
+  "raw_file": "raw/support_knowledgebase_trace-route-guide_85cad1b201.html"
+}

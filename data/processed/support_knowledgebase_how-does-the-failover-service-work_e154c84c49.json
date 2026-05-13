@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/how-does-the-failover-service-work",
+  "title": "How does the Failover Service Work?",
+  "category": "server-monitoring",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:28:20.915210+00:00",
+  "text": "How does the Failover Service Work?\nLast updated: April 22, 2024\nOnce our monitoring system detects and confirms a critical state for your service, it then issues the command to enable your offline settings for the hostname that is being monitored. \u00a0If your service produces a warning or unknown status the failover will not occur.\nThe offline settings will take effect within 5 minutes. The\nMonitoring\nsystem will then continue to watch the critical service and then disable your offline settings when the service returns a non-critical or non-warning state.\nNote:\nIf your update client sends an update the failover process will be cancelled.",
+  "raw_file": "raw/support_knowledgebase_how-does-the-failover-service-work_e154c84c49.html"
+}

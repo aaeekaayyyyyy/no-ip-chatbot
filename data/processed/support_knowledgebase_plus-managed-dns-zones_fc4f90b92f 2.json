@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/plus-managed-dns-zones",
+  "title": "What is a Zone?",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:06:24.320874+00:00",
+  "text": "What is a Zone?\nLast updated: July 29, 2025\nZones\u00a0are a space for DNS management of a domain name, in which DNS records for that domain can be created and managed.\nThis article covers:\nBasic information regarding zones.\nHow to obtain more zones.\nFor information on how to configure your service, including your zone with a domain. Please see our guides on\nPlus\nor\nPro\n.\nZones and No-IP\nHaving a zone for a domain enables:\nDynamic DNS to be configured on your own custom domain.\nCreation of sub-domains. For example, if the\u00a0zone is for\nno-ip.com\n, you could create sub-domains such as\nexample.no-ip.com\nor\nwww.noip.com\n.\nCreation of\u00a0all\nsupported\u00a0record types\n.\nZone Count and Upgrading\nYou can view your current zone count\u00a0from the\nDNS Overview\npage. Plus\u00a0and\u00a0Pro\u00a0provides a single zone to start, but can be upgraded to accommodate as many as needed.\nYou can\u00a0select the\u00a0number of zones\u00a0included\u00a0upon initial checkout for Plus or Pro\nor\nUpgrade the amount of zone from your account on the\nDNS Overview\npage\nPricing for additional Zones can be found on\u00a0our\nPlus Product Page\nand\nPro Product Page\nIf you decide to upgrade your\u00a0account\u00a0in the middle of your service period,\u00a0we\u00a0pro-rate the price based on the remaining time you have on your service automatically.\nMore Information\nFor help or additional information for team login, please contact our\nsupport team\n.",
+  "raw_file": "raw/support_knowledgebase_plus-managed-dns-zones_fc4f90b92f.html"
+}

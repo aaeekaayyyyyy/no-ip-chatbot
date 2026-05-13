@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/how-to-flush-mac-dns-cache",
+  "title": "How Do I Flush Mac DNS Cache?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:28:03.962479+00:00",
+  "text": "How Do I Flush Mac DNS Cache?\nLast updated: April 10, 2024\nEvery time you venture onto the Internet DNS resolutions are being made and your computer stores many of them.\nEventually, there will come a time when a bad entry is stored. There are generally two ways to remove these entries. First is to allow 24 hours to pass. During such time your computer will seek out and make the necessary DNS updates. Second would be to flush your DNS.\nThe following guide will walk you through flushing\u00a0your DNS cache.\nThe first step to flushing your DNS, is to open Terminal. In Mac you can do this when you go to your Application folder, then Terminal.\nOnce in Terminal enter in the the line below depending on your OS X version.\nOS X Yosemite v10.10.4:\nsudo killall -HUP mDNSResponder\nOS X Yosemite v10.10 through v10.10.3:\nsudo discoveryutil mdnsflushcache\nOS X Mavericks, Mountain Lion and Lion:\nsudo killall -HUP mDNSResponder\nOS X v10.6:\nsudo dscacheutil -flushcache\nmacOS Big Sur/Monterey:\u00a0sudo dscacheutil -flushcache; sudo killall -HUP mDNSResponder\nOnce submitted you will need to enter in your computer\u2019s password and the DNS cache will be cleared.\nThis video will show you how to clear your DNS cache on Mac.",
+  "raw_file": "raw/support_knowledgebase_how-to-flush-mac-dns-cache_88f00e252d.html"
+}

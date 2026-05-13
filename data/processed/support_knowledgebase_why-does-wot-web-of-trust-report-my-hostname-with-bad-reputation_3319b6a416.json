@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/why-does-wot-web-of-trust-report-my-hostname-with-bad-reputation",
+  "title": "Why Does WOT (Web of Trust) Report My Hostname with Bad Reputation",
+  "category": "general",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:28:37.385294+00:00",
+  "text": "Why Does WOT (Web of Trust) Report My Hostname with Bad Reputation\nLast updated: August 22, 2022\nNoip.com\nallows all\u00a0No-IP free users the ability to attach a hostname, for example host.ddns.net, to our domains. We do not control any of the content on the hostnames that users have created. Some hostnames may\u00a0have content that flags the domain with bad reputation. If a hostname is in violation of our terms of service please report the host with any proof you have to abuse@no-ip.com.",
+  "raw_file": "raw/support_knowledgebase_why-does-wot-web-of-trust-report-my-hostname-with-bad-reputation_3319b6a416.html"
+}

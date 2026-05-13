@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/create-hostname-ipv6-address-aaaa-record-support-question-day",
+  "title": "How do I create a hostname with an IPv6 address or AAAA record?",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:05:55.487505+00:00",
+  "text": "How do I create a hostname with an IPv6 address or AAAA record?\nLast updated: April 7, 2026\nSteps to create an IPv6/AAAA Record\nLogin\nto No-IP\nClick \u201c\nDDNS and Remote Access\u201d\non the left side of the page\nClick \u201c\nDNS Records\u201d\nClick the \u201c\nAdd Record\n\u201d button\nType in your hostname.\u00a0If you are using your own custom domain, please make sure you are adding the record for the correct domain.\nSelect \u201c\nAAAA\u201d\nas the hostname type.\nEnter the IP Address/Target\nClick \u201c\nCreate\u201d\nFor more information about No-IP and the services we offer, visit\nhttps://www.noip.com\nVisit our Knowledge Base for more information on AAAA records and IPv6 addresses.\nhttp://noip.co/1McB9z1\nFor Support Questions and Help visit our extensive Knowledge Base\nhttps://www.noip.com/support\nor open a support ticket\nhttps://www.noip.com/ticket",
+  "raw_file": "raw/support_knowledgebase_create-hostname-ipv6-address-aaaa-record-support-question-day_66bda7c32a.html"
+}

@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/how-do-i-change-my-dns-servers-if-my-domain-is-registered-with-godaddy",
+  "title": "How Do I Change My DNS Servers if My Domain is Registered with GoDaddy?",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:06:31.519168+00:00",
+  "text": "How Do I Change My DNS Servers if My Domain is Registered with GoDaddy?\nLast updated: November 19, 2018\nTo modify, add, or delete nameservers (DNS) for your GoDaddy domain(s), just follow these simple steps:\nLogin to the\nGoDaddy Account Manager\n.\nClick on the \u201c+\u201d sign next to \u201cDomains\u201d.\nLocate your domain name and click \u201cManage\u201d on the right side of the domain.\nUnder the \u201cSettings\u201d tab you will need to locate \u201cNameservers\u201d and click \u201cManage\u201d.\nBubble \u201cCustom\u201d, then click \u201cAdd Nameserver\u201d and enter the Nameservers below. Click \u201cOk\u201d, then click \u201cSave\u201d.\nNote:\nDNS server changes may take 24-48 hours to update or propagate throughout the Internet. You will see downtime during propagation.\nDNS Nameservers:\nns1.no-ip.com\nns2.no-ip.com\nns3.no-ip.com\nns4.no-ip.com",
+  "raw_file": "raw/support_knowledgebase_how-do-i-change-my-dns-servers-if-my-domain-is-registered-with-godaddy_3f90367fcc.html"
+}

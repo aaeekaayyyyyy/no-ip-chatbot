@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/duc-logs-linux",
+  "title": "DUC Logs (Linux)",
+  "category": "general",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:29:56.194998+00:00",
+  "text": "DUC Logs (Linux)\nLast updated: March 6, 2024\nLogs are a valuable\u00a0resource when troubleshooting DDNS issues. In this guide\u00a0we will show you how to find those logs and output them to a text file.\nUse the following command in your terminal to\u00a0display all available application logs.\nsudo journalctl -u noip-duc\nYou can use a pipe\n|\nand tail for the logs to be outputted as a text file with a specific amount of lines.\nsudo journalctl -u noip-duc | tail -n [number of lines you would like to be output in the output log file] > noiplogs.txt\nThe log file\u00a0can be viewed\u00a0in your home directory (/home/$USER) using the following command.\ncat noiplogs.txt\nIf you need additional assistance, contact our\nsupport team\n.",
+  "raw_file": "raw/support_knowledgebase_duc-logs-linux_32d8629566.html"
+}

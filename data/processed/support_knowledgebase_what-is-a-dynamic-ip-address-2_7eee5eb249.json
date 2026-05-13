@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-is-a-dynamic-ip-address-2",
+  "title": "What is a Dynamic IP Address?",
+  "category": "general",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:23.945708+00:00",
+  "text": "What is a Dynamic IP Address?\nLast updated: August 27, 2015\nA dynamic IP address is an IP address that is not static, meaning it can change from time to time. Most cable and DSL services use dynamic IP addresses because they are\u00a0more cost effective. Even though your IP address is classified as dynamic, it is possible that it may stay the same for days, weeks or even months at a time. This all depends\u00a0on your Internet Service Provider.\nCheck out the\nservices\nNo-IP offers to help\u00a0keep your dynamic IP address updated and your server running.",
+  "raw_file": "raw/support_knowledgebase_what-is-a-dynamic-ip-address-2_7eee5eb249.html"
+}

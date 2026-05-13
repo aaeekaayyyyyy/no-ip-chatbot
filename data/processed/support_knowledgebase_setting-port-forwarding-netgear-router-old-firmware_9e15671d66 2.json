@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/setting-port-forwarding-netgear-router-old-firmware",
+  "title": "How to Port Forward a Netgear Router (Old Firmware)",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:06:09.675871+00:00",
+  "text": "How to Port Forward a Netgear Router (Old Firmware)\nLast updated: August 31, 2022\nThis guide for the older firmware of the Netgear router. If you are looking for the latest genie firmware, please review\nthis article\n.\nStep 1:\nLogin to the Netgear router via the default gateway address.\nStep 2:\nClick \u201cPort Forwarding\u201d under \u201cAdvanced\u201d on\nthe left-hand navigation bar.\nStep 3:\nSelect \u201cAdd Custom Service.\u201d\nStep 4:\nEnter a Service Name, Starting Point, End Point and IP Address. Then click \u201cApply.\u201d\nYou should now be able to connect to your device via a web browser. Simply enter your hostname followed by the port number into the address bar. For example http://hostname.ddns.net:8000",
+  "raw_file": "raw/support_knowledgebase_setting-port-forwarding-netgear-router-old-firmware_9e15671d66.html"
+}

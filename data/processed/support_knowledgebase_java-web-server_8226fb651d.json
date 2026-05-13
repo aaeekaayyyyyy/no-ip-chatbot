@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/java-web-server",
+  "title": "Java Web Server",
+  "category": "ssl-certificates",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:28:46.543786+00:00",
+  "text": "Java Web Server\nLast updated: October 28, 2014\nGenerating a Certificate Signing Request (CSR) using Java Based Web Servers\nPlease note, as of January 2011, all CSR\u2019s must be generated with a key length of 2048\nUse the keytool command to create the key file:\nkeytool -genkey -keyalg RSA -keystore domain.key -validity 360 (NOTE validity may vary)\nThe following questions will be asked if not known:\nEnter keystore password: (NOTE remember this for later use).\nWhat is your first and last name?\nThis is the Common Name (Domain Name).\nWhat is the name of your organizational unit?\nWhat is the name of your organization?\nWhat is the name of your City or Locality?\nWhat is the name of your State or Province?\nWhat is the two-letter country code for this unit?\nYou will then be asked if the information is correct.\nIs CN=www.yourdomain.com, OU=Your Organizational Unit, O=Your Organization, L=Your City, ST=Your State, C=Your Country correct?\nWhen you answer \u2018y\u2019 or \u2018yes\u2019 the password is then requested.\nEnter key password for <mykey>.\nNote:\nMake a note of this password.\n<mykey> is the default alias for the certificate.\nUse the keytool command to create the CSR file.\nkeytool -certreq -keyalg RSA -file domain.csr -keystore domain.key\nYou will be prompted to enter the password.\nEnter keystore password:\nIf the password is correct then the CSR is created.\u00a0If the password is incorrect then a password error is displayed.\u00a0You will need the text from this CSR when requesting a certificate.",
+  "raw_file": "raw/support_knowledgebase_java-web-server_8226fb651d.html"
+}

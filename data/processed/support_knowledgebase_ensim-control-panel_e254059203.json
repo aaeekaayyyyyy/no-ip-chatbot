@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/ensim-control-panel",
+  "title": "Ensim Control Panel",
+  "category": "ssl-certificates",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:31:19.298970+00:00",
+  "text": "Ensim Control Panel\nLast updated: October 28, 2014\nGenerating a Certificate Signing Request (CSR) using Apache via Ensim Webppliance 3.1.x\nPlease note, as of January 2011, all CSR\u2019s must be generated with a key length of 2048\nLogin to the \u201cSite Administrator\u201d or \u201cAppliance Administrator\u201d and select the site to administer.\nSelect \u201cServices\u201d.\nSelect the \u201cActions\u201d box next to Apache Web Server and then select \u201cSSL Settings\u201d.\nSelect \u201cGenerate\u201d and fill in the required details, the site name will automatically be entered into the Common Name field, ensure this is correct and contains the Fully Qualified Domain Name (e.g. secure.NetworkSolutions.com, www.NetworkSolutions.com, support.NetworkSolutions.com).\nSelect \u201cSave\u201d and you are presented with the RSA Key and the Certificate Request (CSR).\nCopy the Certificate Request into a text editor, this will be required when you purchase your certificate.\nDo not delete this request as it will be needed during the installation of your SSL certificate.\nStill have questions? Feel free to contact our\nsupport\nteam for additional help.",
+  "raw_file": "raw/support_knowledgebase_ensim-control-panel_e254059203.html"
+}

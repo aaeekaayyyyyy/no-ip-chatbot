@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/i-just-got-a-notice-about-my-service-what-do-the-different-states-mean",
+  "title": "Notice About Monitor Service: What do the Different States Mean?",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:05:08.622755+00:00",
+  "text": "Notice About Monitor Service: What do the Different States Mean?\nLast updated: June 11, 2024\nThese are the main states that a service can be in.\nNormal:\nEverything is running fine\nWarning:\nThe device is not working correctly, or it is responding slowly.\nCritical:\nMonitoring was unable to communicate with your device.\nUnknown:\nMonitoring did not understand the response from your\ndevice.\nRecovery:\nThe device\nwas in a critical state, but is now working.\nOffline\n- For Advanced Monitoring only\n:\nThe offline settings for the hostname have been enabled.\nDid this answer your question? If not contact our\nsupport\nteam for additional assistance.",
+  "raw_file": "raw/support_knowledgebase_i-just-got-a-notice-about-my-service-what-do-the-different-states-mean_102dc688b8.html"
+}

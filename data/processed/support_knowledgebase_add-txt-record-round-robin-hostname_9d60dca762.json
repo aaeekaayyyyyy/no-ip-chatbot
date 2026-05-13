@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/add-txt-record-round-robin-hostname",
+  "title": "How to add a TXT Record to a Round Robin Hostname",
+  "category": "dns",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:27:46.044719+00:00",
+  "text": "How to add a TXT Record to a Round Robin Hostname\nLast updated: March 6, 2024\nHow to add a TXT Record to a Round Robin Hostname\nThis article explains the steps necessary to add TXT records to Round Robin DNS type hostnames. In general, the Round Robin hostname will need to be temporarily set\u00a0as an A record DNS type to add the TXT record. Once the TXT record is added, the hostname can be set back to a hostname type of Round Robin. The details steps can be found below:\n1. From your No-IP Account, click My Services at the left, then DNS Records. Find the\u00a0hostname/domain and click\u00a0its Modify button.\nTake note of your current Round Robin settings, as you will need to re-enter this information after the TXT Record is added.\n2. Under\nHostname Type\n, click\nDNS Hostname (A)\nto select the\nA Record\nand save the changes by clicking\nUpdate Hostname\nat the bottom of the page.\n3. Now that the hostname is an A Record type, find and\nModify\nthe hostname again.\n4. Scroll down to the\nAdvanced Records\nand click the\nTXT\nbutton.\n5. Here, you can insert your TXT Record details into the\nData\nfield. Click the\nAdd\nbutton to save your changes.\n6. Finally, navigate back to the hostname and\nModify\nit. Click the\nDNS Hostname (Round Robin)\noption\u00a0and re-enter the information. When finished, click the\nUpdate Hostname\nbutton to save your changes.\nThe TXT Record has now been added and the hostname set back to Round Robin.",
+  "raw_file": "raw/support_knowledgebase_add-txt-record-round-robin-hostname_9d60dca762.html"
+}

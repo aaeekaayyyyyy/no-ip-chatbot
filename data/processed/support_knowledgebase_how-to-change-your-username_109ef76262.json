@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/how-to-change-your-username",
+  "title": "How to Change Your Credentials",
+  "category": "my-no-ip",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:28:18.155343+00:00",
+  "text": "How to Change Your Credentials\nLast updated: April 8, 2024\nYou can adjust your account\u2019s username within your account; this can only be done after logging into your account.\u00a0You can change the No-IP email address by logging in at:\nhttps://www.noip.com/login\nFollow the steps below to adjust your username:\nClick \u201cAccount\u201d along the left side of the page.\nA drop down menu should appear. Click \u201cAccount Info.\u201d\nClick \u201cChange Username.\u201d\nInput your new username into the field and click \u201cSave.\u201d\nTo adjust you email:\nClick \u201cChange Email\u201d\nA pop up should appear.\u00a0Input your new email address into the field, and click \u201cSave.\u201d\nYou will receive a confirmation email at the new address to complete the change.\nClick \u201cConfirm\u201d to complete the changes.\nNote: When changing the username on your account you will need to update any Dynamic Update Client to\u2002reflect this change. It takes approximately 25 minutes for these changes to be recognized. If your Client is using the email address and not your username (or vice versa), you do not need to make any changes to the client.",
+  "raw_file": "raw/support_knowledgebase_how-to-change-your-username_109ef76262.html"
+}

@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/website-pro-3x",
+  "title": "Website Pro 3.x",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:06:51.285849+00:00",
+  "text": "Website Pro 3.x\nLast updated: October 28, 2014\nGenerating a Certificate Signing Request (CSR) using Website Pro 3.x\nPlease note, as of January 2011, all CSR\u2019s must be generated with a key length of 2048\nA CSR is a file containing your certificate application information, including your Public Key. Generate your CSR and then copy and paste the CSR file into the web form in the enrollment process.\nGenerate Keys and Certificate Signing Request:\nOpen \u201cWebsite Server Properties\u201d and select \u201cKey Ring\u201d.\nSelect \u201cNew Key Pair\u201d and follow the wizard.\nEnsure all the details you enter are correct.\nWhen you have completed the wizard select \u201cDone\u201d, do not select the box to choose a Certification Authority.\nWhen enrolling for a Certificate locate the CSR file and copy/paste the Certificate Request text into the CSR box. Complete the online enrollment process.",
+  "raw_file": "raw/support_knowledgebase_website-pro-3x_c06ce2b3f6.html"
+}

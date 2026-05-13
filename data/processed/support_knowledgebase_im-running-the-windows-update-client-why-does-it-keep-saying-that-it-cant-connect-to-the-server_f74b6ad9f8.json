@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/im-running-the-windows-update-client-why-does-it-keep-saying-that-it-cant-connect-to-the-server",
+  "title": "Windows Update Client Can\u2019t Connect to the Server?",
+  "category": "update-clients",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:39.087605+00:00",
+  "text": "Windows Update Client Can\u2019t Connect to the Server?\nLast updated: October 28, 2014\nWhat does it means when the Windows Update Client says it can\u2019t connect to the server? This means the update client was unable to establish communications with our server. Try going into the options screen, and setting the \u201cUse Alternate Port\u201d option.\nDid this answer your question? If not contact our\nsupport\nteam for further assistance.",
+  "raw_file": "raw/support_knowledgebase_im-running-the-windows-update-client-why-does-it-keep-saying-that-it-cant-connect-to-the-server_f74b6ad9f8.html"
+}

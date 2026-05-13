@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-does-the-response-current-admin-does-not-match-mean",
+  "title": "What is the Response \"Current Admin Does Not Match\"",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:05:13.993236+00:00",
+  "text": "What is the Response \"Current Admin Does Not Match\"\nLast updated: April 22, 2024\nIf you are getting the response \u201cCurrent Admin Does Not Match\u201d, this\u00a0means that the email address you have entered when setting up the transfer does not match the email address listed in the Administrative contact section of the Whois entry for your domain. This address is probably\nNOT\nyour noip.com account address. It is probably the address you used when initially registering your domain name at your current registrar. To see what the administrative contact email currently is, try looking up the domain at\nWhois Source\n.",
+  "raw_file": "raw/support_knowledgebase_what-does-the-response-current-admin-does-not-match-mean_d81777ff57.html"
+}

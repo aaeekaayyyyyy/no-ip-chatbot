@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-devices-support-no-ips-dynamic-dns-update-service",
+  "title": "What Devices Support No-IP\u2019s Dynamic DNS Update Service?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:13.532224+00:00",
+  "text": "What Devices Support No-IP\u2019s Dynamic DNS Update Service?\nLast updated: April 22, 2024\nThis list is out of date.\u00a0 Many more device types have added support for No-IP DDNS.\u00a0 If your specific device doesn\u2019t have DDNS capabilities you can always use our DUC program instead:\u00a0https://www.noip.com/download\nNewer\nSMC\nrouters or\nSMC\nrouters with updated firmware\nSonicWall\nrouters\nDrayTek\nrouters\nMost\nTrendnet\nrouters\nFoscam\nwith updated firmware\nMost\nCradlePoint\nMost\nThomson TG\nrouters\nSynology\nNAS\nSymantec\nhas support built into a few of their models. \u00a0(Use a username if your email address is longer than 15 characters.)\nDD-WRT\nFirmware\nOpenWRT\nFirmware\nTomato\nFirmware\nMost\nFRITZ!Box\nrouters\nSpeedTouch\nversion 4.3 to 8.2\nASUS routers\nsupport No-IP for DDNS\nNewer\nNetgear\nrouters are fully integrated with No-IP\u2019s DDNS service\nTP-Link\nrouters\nNewer\nUbiquiti\nrouters are fully integrated with No-IP\u2019s DDNS service\nIf you have a router that you would like to see support for, we suggest you contact the manufacturer and ask them to add support.",
+  "raw_file": "raw/support_knowledgebase_what-devices-support-no-ips-dynamic-dns-update-service_abad1ee585.html"
+}

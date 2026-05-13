@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/my-isp-blocks-port-80-what-can-i-do",
+  "title": "My ISP Blocks Port 80, What Can I Do?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:29:08.782766+00:00",
+  "text": "My ISP Blocks Port 80, What Can I Do?\nLast updated: April 17, 2024\nIf your Internet Service Provider is blocking Port 80, you can use our\nPort 80 Redirect\nfeature listed under the modify hostname page. To do this, set the IP address and the port you would like http requests sent to in the fields pictured below. If your IP address is dynamic (one that changes and is not always the same) be sure to run our\nDynamic Update Client\nand select\u00a0the\u00a0hostname.",
+  "raw_file": "raw/support_knowledgebase_my-isp-blocks-port-80-what-can-i-do_fbf3885e15.html"
+}

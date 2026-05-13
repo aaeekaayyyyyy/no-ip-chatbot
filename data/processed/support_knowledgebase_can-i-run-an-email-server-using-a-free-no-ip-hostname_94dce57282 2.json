@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/can-i-run-an-email-server-using-a-free-no-ip-hostname",
+  "title": "Can I Run an Email Server Using a Free No-IP Hostname?",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:06:54.553719+00:00",
+  "text": "Can I Run an Email Server Using a Free No-IP Hostname?\nLast updated: April 17, 2024\nYes, but most ISPs (Internet Service Providers) block port 25 (mail port) for both inbound and outbound. You will need\nNo-IP Reflector\nto help you get around your ISP for inbound email and\nNo-IP Alternate-port SMTP\ncan help with outbound email.\nIf you\u2019d like to use your free hostname with a mail service, you should be able to create up to 5 MX records under any No-IP hostname. In order to do this please navigate the left side menu to\nDynamic DNS\n>\nNo-IP Hostnames\n>\nModify\non the desired hostname. At the bottom of the modification page, you will see the section to enter the required MX records. From here you should be able to\u00a0enter the hostname of your email server in the external mail exchanger field (MX Record) when modifying the\u00a0host that you wish to accept mail.",
+  "raw_file": "raw/support_knowledgebase_can-i-run-an-email-server-using-a-free-no-ip-hostname_94dce57282.html"
+}

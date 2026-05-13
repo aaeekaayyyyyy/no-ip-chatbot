@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-are-the-ip-addresses-of-the-monitoring-servers-so-i-can-white-list-them-in-my-firewall",
+  "title": "IP Addresses for No-IP\u2019s Monitoring Servers",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:29:47.062267+00:00",
+  "text": "IP Addresses for No-IP\u2019s Monitoring Servers\nLast updated: April 22, 2024\nIf you block inbound traffic you will need to allow our monitoring servers through our firewall. Our monitoring servers use the following IP addresses:\n69.65.5.103\n8.23.224.155\n204.16.252.62\n69.65.5.124\n69.65.19.124\n50.19.220.154\n34.193.234.94\nMonitoring servers are being updated. The updates will be made after October 26, 2021. Add the following IP address to your firewall before October 26, 2021:\n158.247.6.163\n8.23.224.155\n204.16.252.62\n34.193.234.94\n69.65.5.103\nThese addresses may change in the future, we will keep the list on this page updated at all times.",
+  "raw_file": "raw/support_knowledgebase_what-are-the-ip-addresses-of-the-monitoring-servers-so-i-can-white-list-them-in-my-firewall_fdfa949aa8.html"
+}

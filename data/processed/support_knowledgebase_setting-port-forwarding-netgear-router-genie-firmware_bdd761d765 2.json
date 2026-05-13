@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/setting-port-forwarding-netgear-router-genie-firmware",
+  "title": "How to Port Forward a Netgear Router with Genie Firmware",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:06:03.509438+00:00",
+  "text": "How to Port Forward a Netgear Router with Genie Firmware\nLast updated: March 10, 2026\nIf you\u2019re trying to access a device on your network from outside your home or office,\nport forwarding\nis required. If you do not port forward your router, you will only be able to access your device on the internal network.\nWhat You\u2019ll Learn in This Article\nWhat port forwarding does and why it\u2019s required for remote access\nHow to log into your Netgear router using the default gateway\nWhere and how to configure port forwarding in Genie firmware\nHow to test your setup using your hostname and port number\nStep-by-step Configuration\nStep 1:\nLogin to the Netgear router via the default gateway address.\nStep 2:\nSelect \u201cAdvanced\u201d and then \u201cPort Forwarding/Port Triggering.\u201d\nStep 3:\nSelect \u201cAdd Custom Service.\u201d\nStep 4:\nEnter a Device Name, Starting Port, End Port, and IP Address. Select \u201cTCP/UDP\u201d under Protocol.\nYou should now be able to connect to your device via a web browser. Simply enter your hostname followed by the port number into the address bar. For example http://hostname.ddns.net:8000",
+  "raw_file": "raw/support_knowledgebase_setting-port-forwarding-netgear-router-genie-firmware_bdd761d765.html"
+}

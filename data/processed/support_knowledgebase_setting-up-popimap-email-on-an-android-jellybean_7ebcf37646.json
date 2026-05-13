@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/setting-up-popimap-email-on-an-android-jellybean",
+  "title": "Setting up POP/IMAP Email on an Android (Jellybean)",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:31:11.501323+00:00",
+  "text": "Setting up POP/IMAP Email on an Android (Jellybean)\nLast updated: October 12, 2015\nFollow the guide below to set up POP/IMAP email on an Android device.\nStep 1:\nGo to \u201cApps\n\u201c.\nStep 2:\nGo to \u201cEmail\u201d.\nStep 3:\nClick on the\n\u201c\nMenu\u201d button.\nStep 4:\nGo to \u201cSettings\n\u201c.\nStep 5:\nClick on \u201c\n+\n\u201c.\nStep 6:\nEnter your full email address and password for the email account. The description field can be filled in as you see fit.\nStep 7:\nAfter hitting \u201cnext\u201d you will select the desired protocol.\nStep 8:\nEnter in our mail server information. For POP/IMAP server enter\nmail.noip.com\nand for username enter your\u00a0full email address. Example\n\u201cyou@youremailaddress.com\u201d\n. If the password field is not filled in, re-enter it again. \u00a0Select Port 143 for inbound IMAP port. Select Port 146 for inbound POP.\nStep 9\n:\u00a0Enter in our mail server information. For the host SMTP server enter\nmail.noip.com\nand for username enter your\u00a0full email address. Example\n\u201cyou@youremailaddress.com\u201d\n. If the password field is not filled in, re-enter it again. Select Port 587 or 465 with SSL for outbound server.\nStep 10:\nProceed to the following steps on screen.",
+  "raw_file": "raw/support_knowledgebase_setting-up-popimap-email-on-an-android-jellybean_7ebcf37646.html"
+}

@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/i-have-no-ip-pop3imap-how-do-i-retrieve-my-email-using-my-email-client",
+  "title": "I Have No-IP POP3/IMAP. How do I Retrieve my Email?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:31:04.623660+00:00",
+  "text": "I Have No-IP POP3/IMAP. How do I Retrieve my Email?\nLast updated: October 29, 2014\nEach mail client has a slightly different method for\u00a0adding a Mailbox to your mail client. You will need to use the following settings in order to retrieve your email.\nPOP3 Server\n: mail.noip.com, port 110 or 995 with SSL enabled.\nIMAP Server\n: mail.noip.com, port 143 or 993 with SSL enabled.\nOutbound SMTP\n: mail.noip.com, port 587 or 465 with SSL enabled (requires authentication).\nWebmail\n:\nhttps://mail.noip.com/\n.\nUsername\n: \u00a0Your complete email address, e.g. user@\nexample.com.\nMX Record:\nmx.noip.com\nPlease feel free to use our step by step instructions for\nOutlook\n,\nMac Mail\nand\nThunderbird\n.",
+  "raw_file": "raw/support_knowledgebase_i-have-no-ip-pop3imap-how-do-i-retrieve-my-email-using-my-email-client_ad8a4c4a95.html"
+}

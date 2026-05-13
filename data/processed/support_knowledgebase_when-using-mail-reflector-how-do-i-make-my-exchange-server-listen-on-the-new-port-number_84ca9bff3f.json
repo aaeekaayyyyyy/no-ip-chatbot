@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/when-using-mail-reflector-how-do-i-make-my-exchange-server-listen-on-the-new-port-number",
+  "title": "Mail Reflector: How to Make the Exchange Server Listen on the New Port Number?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:31:02.673994+00:00",
+  "text": "Mail Reflector: How to Make the Exchange Server Listen on the New Port Number?\nLast updated: September 20, 2022\nExchange 2000 / 2003:\nTo change the SMTP listening port on a server that is running 2000 or 2003 from port 25 to another port\u00a0(for example: port 2525) follow these steps:\nStart the Exchange System Manager.\nLocate and click \u201cServer Name,\u201d click \u201cProtocols\u201d and then click \u201cSMTP.\u201d\nRight click the Default SMTP Virtual Server object, and then click \u201cProperties.\u201d\nOn the \u201cGeneral\u201d tab, click the \u201cAdvanced\u201d button, click the \u201cEdit\u201d button, and then set the \u201cTransmission Control Protocol\u201d (TCP) port to 2525 (or whatever new value you require).\nExchange 2007\n:\nExchange 2007 uses RECEIVE and SEND connectors (one for receiving mail and the other for sending mail), so it will be necessary to change the RECEIVE connector.\nTo reach the RECEIVE connector in the Exchange Management Console navigate to:\nHub Transport\nProperties\nNetwork\nLocal IP Addresses (Edit Receive Connector Binding)\nDid you find this guide helpful? Find more just like this on your\nKnowledge Base.",
+  "raw_file": "raw/support_knowledgebase_when-using-mail-reflector-how-do-i-make-my-exchange-server-listen-on-the-new-port-number_84ca9bff3f.html"
+}

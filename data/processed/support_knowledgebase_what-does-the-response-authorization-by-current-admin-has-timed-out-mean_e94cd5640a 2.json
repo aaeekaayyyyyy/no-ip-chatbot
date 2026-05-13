@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-does-the-response-authorization-by-current-admin-has-timed-out-mean",
+  "title": "Authorization by Current Admin has Timed Out",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:05:15.978862+00:00",
+  "text": "Authorization by Current Admin has Timed Out\nLast updated: April 22, 2024\nThis means that the confirmation email sent to the current admin email address never received a response. Approximately 2-3 days after you submit your transfer, a confirmation email will be sent to the current admin email address for the domain. This email will be from srsplus.com, our partner company. Please be sure that no spam filters or blacklists have blocked this email. To confirm the transfer, you need to simply click the link provided in the email and follow the instructions.\nDid this answer your question? If not contact our\nsupport\nteam now for further assistance.",
+  "raw_file": "raw/support_knowledgebase_what-does-the-response-authorization-by-current-admin-has-timed-out-mean_e94cd5640a.html"
+}

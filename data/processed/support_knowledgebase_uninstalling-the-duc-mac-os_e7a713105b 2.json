@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/uninstalling-the-duc-mac-os",
+  "title": "Uninstalling the DUC for Mac OS",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:07:06.335159+00:00",
+  "text": "Uninstalling the DUC for Mac OS\nLast updated: March 6, 2024\nIf you want to uninstall the older version of the DUC, version 3.x,\nfollow this guide instead.\nUninstalling the DUC for Mac is easy!\nSimply drag No-IP DUC into the trash, or right click on No-IP DUC in your\nApplications\nfolder and click\nMove to Trash.\nThis will remove the No-IP DUC from your Mac device.\nTo remove the No-IP account credentials for a fresh install:\nNo-IP DUC will need to be installed to perform this action.\nYour No-IP account credentials will remain in your keychain even after uninstalling the DUC. If you want to completely remove these for a fresh install or for a different reason, follow the steps below:\nWith the Mac No-IP DUC running, hold the Option\u2325 key while clicking on the No-IP Logo in the Status Bar.\nClick\nQuit and Logout\nto completely remove your No-IP account credentials from your device.\nNow proceed to uninstall the No-IP DUC by moving it to the trash.\nIf you need further assistance, feel free to check out our\nKnowledge Base\nor contact our\nSupport Team.",
+  "raw_file": "raw/support_knowledgebase_uninstalling-the-duc-mac-os_e7a713105b.html"
+}

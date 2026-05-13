@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/duc-compatibility-with-windows",
+  "title": "DUC Compatibility with Windows",
+  "category": "update-clients",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:27:41.205509+00:00",
+  "text": "DUC Compatibility with Windows\nLast updated: March 6, 2024\nDUC Compatibility with\u00a0 Windows\nWe have upgraded our systems to use the most up to date encryption methods.\nBecause of this, older versions of Windows (XP, 2003, etc) are not\u00a0compatible with these new encryption protocols.\nIf you are using our newest Dynamic Update Client (DUC) on an older version of Windows,\nyou may face issues, such as a \u201cTime Out\u201d error when logging in, or a failure to retrieve your hostnames.\nIf you are using an older version, there is the\u00a0previous release of the DUC that may work,\nit\u00a0can be found here:\nhttp://noip.com/client/ducsetup.exe",
+  "raw_file": "raw/support_knowledgebase_duc-compatibility-with-windows_978d77afbe.html"
+}

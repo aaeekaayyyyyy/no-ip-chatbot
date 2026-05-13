@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/duc-logs-macos",
+  "title": "DUC Logs (MacOS)",
+  "category": "general",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:29:58.149463+00:00",
+  "text": "DUC Logs (MacOS)\nLast updated: March 6, 2024\nLogs are a valuable\u00a0resource when troubleshooting DDNS issues. In this guide\u00a0we will show you how to find update logs from the DUC and output them to a text file.\nFirst,\u00a0open the Mac OS DUC. You can find the application using Spotlight search. Press\nCMD + Space\nand\u00a0type\nNo-IP DUC\n.\nIf you are not already logged in, use your No-IP account credentials to do so.\nIf you created a\nDDNS Key\nfor your host, use those credentials instead.\nNext, locate the\nNo-IP logo\non your status bar and click on\nView Logs\n.\nIf you need to export the file, you can click\nReveal\nto display the .log file in Finder.\nIf you need additional assistance, contact our\nsupport team\n.",
+  "raw_file": "raw/support_knowledgebase_duc-logs-macos_52c8ec150e.html"
+}

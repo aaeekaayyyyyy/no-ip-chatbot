@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/iplanet-4-1",
+  "title": "iPlanet 4.1",
+  "category": "ssl-certificates",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:31:13.420767+00:00",
+  "text": "iPlanet 4.1\nLast updated: November 4, 2021\nGenerating a Certificate Signing Request (CSR) using iPlanet 4.1 Web Servers\nPlease note, as of January 2011, all CSR\u2019s must be generated with a key length of 2048 and using the SHA256 hash algorithm\nCreating a CSR:\nSign onto the Web server and select the server to manage.\nSelect the \u201cSecurity\u201d tab and then \u201cRequest a Certificate\u201d.\nComplete the required boxes and click \u201cOK\u201d.\nAn email is then sent to the email address specified containing your CSR.\nThe CSR will be required when ordering your certificate.\nYou can also use OpenSSL instead.\u00a0 The CSR creation doesn\u2019t need to be done on the server itself.\nOpenSSL Download\nOpenSSL Guide\nDo you still have questions? If so contact No-IP\u2019s\nsupport\nteam today.",
+  "raw_file": "raw/support_knowledgebase_iplanet-4-1_6625b85942.html"
+}

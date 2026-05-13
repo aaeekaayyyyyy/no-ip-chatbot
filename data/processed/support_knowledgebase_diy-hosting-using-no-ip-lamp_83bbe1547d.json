@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/diy-hosting-using-no-ip-lamp",
+  "title": "DIY Hosting Using No-IP & LAMP",
+  "category": "servers-and-remote-access",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:27:48.168476+00:00",
+  "text": "DIY Hosting Using No-IP & LAMP\nLast updated: April 17, 2024\nBelow is a complete step by step process for configuring your server.\nFirst, we will need the following three things:\nNoIP.com\nAccount\nComputer/Server\nServer Software\n1. The first step is to create a\nNoIP.com\naccount and host name. If you have not done so please click\nhere\n.\n2. Next, install the server software.\u00a0You will want to install Taskel first and then the server bundle after.\nYou should see a screen similar to this after running the \u201cInstall Lamp-server.\u201d\n3. You will then want to set a MySQL root password.\n4. Test to see that it\u00a0has been successfully installed:\n5. You can access Apache by typing 127.0.0.1 or\nhttp://localhost\n(by default it will be listening on port 80) in your browser address bar. By default the directory for apache server pages is /var/www . It needs root access in order to put files in. A way to do it is by just starting the file browser as root in a terminal:\nor\nIf you want to make /var/www your own:\nNote\n: U\nse only for non-production web servers \u2013 this is not the most secure way to do things.\n6. To check the status of your PHP installation:\nand insert the following line\n7. The last step is to make sure that your port forwarding settings in your router are correctly configured. More port forwarding information can be found\nhere\n.",
+  "raw_file": "raw/support_knowledgebase_diy-hosting-using-no-ip-lamp_83bbe1547d.html"
+}

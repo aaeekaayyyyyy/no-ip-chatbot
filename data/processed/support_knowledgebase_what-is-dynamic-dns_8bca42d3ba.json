@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-is-dynamic-dns",
+  "title": "Dynamic DNS: What is it?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:28:36.079797+00:00",
+  "text": "Dynamic DNS: What is it?\nLast updated: June 14, 2022\nDynamic DNS is a system for allowing an Internet domain name (something.com) to be assigned to a dynamic (one that changes and is not always the same) IP address. Since the dynamic IP address changes, Dynamic DNS makes it possible for other computers on the Internet to establish connections to that machine without needing to know the actual IP address.\nThe IP address is tracked using No-IP\u2019s\nDynamic Update Client (DUC) software\n. When the address changes, the DNS record is automatically updated and connections made to the domain name get sent to the correct IP address regardless of what it\u2019s changed to. The IP address can also be sent by any DDNS capable device such as a router or DVR.\u00a0 For more information, check our guide:\u00a0https://www.noip.com/support/knowledgebase/how-to-configure-ddns-in-router/",
+  "raw_file": "raw/support_knowledgebase_what-is-dynamic-dns_8bca42d3ba.html"
+}

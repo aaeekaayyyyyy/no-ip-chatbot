@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-should-my-mx-records-be-for-mail-reflector",
+  "title": "What Should My MX Records Be For Mail Reflector?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:45.696635+00:00",
+  "text": "What Should My MX Records Be For Mail Reflector?\nLast updated: October 22, 2014\nA domain with mail\nReflector\nshould have the MX records shown below. \u00a0Be sure to set and test the primary destination for your email by going to the \u201cMail\u201d tab on our site after logging in. \u00a0Then click \u201cConfigure\u201d on your Reflector service.\nNote:\nMail1.no-ip.com must have a lower number (highest priority)\u00a0than mail2.no-ip.com.\nExample:\nHost\nPriority\nmail1.no-ip.com\n5\nmail2.no-ip.com\n10\nIf you are managing the DNS for your domain through No-IP, the MX records are located on the root level domain entry on the \u201cHosts/Redirects\u201d tab on our site. \u00a0Not on the \u201cmail.domain.com\u201d host entry.",
+  "raw_file": "raw/support_knowledgebase_what-should-my-mx-records-be-for-mail-reflector_77e8f3db81.html"
+}

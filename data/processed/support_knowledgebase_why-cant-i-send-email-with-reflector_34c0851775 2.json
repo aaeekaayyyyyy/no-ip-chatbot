@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/why-cant-i-send-email-with-reflector",
+  "title": "Why can\u2019t I Send Email with Reflector?",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:06:59.104671+00:00",
+  "text": "Why can\u2019t I Send Email with Reflector?\nLast updated: April 17, 2024\nThe No-IP\nMail Reflector service\nonly provides an inbound SMTP service. \u00a0This is used to get email into your server on blocked port 25.\nFor\noutbound SMTP\n(sending mail) you may use our outbound SMTP solution, which is called\nAlternate Port SMTP\nto get around blocked outbound port 25, or if your ISP provides an SMTP server, you may contact them for details on setting this up.",
+  "raw_file": "raw/support_knowledgebase_why-cant-i-send-email-with-reflector_34c0851775.html"
+}

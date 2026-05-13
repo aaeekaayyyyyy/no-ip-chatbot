@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/is-there-a-limit-on-how-much-space-my-backup-mx-service-can-take-on-your-servers",
+  "title": "Is There a Limit on How Much Space My Backup MX Service can Take on Your Servers?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:45.066949+00:00",
+  "text": "Is There a Limit on How Much Space My Backup MX Service can Take on Your Servers?\nLast updated: May 2, 2022\nNo, there is no space limit on the Backup MX\nservice\n. However, the Backup MX service will only store queued emails for 7 days before returning them to the sender.",
+  "raw_file": "raw/support_knowledgebase_is-there-a-limit-on-how-much-space-my-backup-mx-service-can-take-on-your-servers_94a72c1084.html"
+}

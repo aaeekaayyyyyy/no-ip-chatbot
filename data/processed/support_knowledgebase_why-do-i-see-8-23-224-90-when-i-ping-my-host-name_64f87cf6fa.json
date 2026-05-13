@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/why-do-i-see-8-23-224-90-when-i-ping-my-host-name",
+  "title": "Why do I see 34.198.182.201 or 34.199.8.144 when I ping my hostname?",
+  "category": "general",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:28:35.438880+00:00",
+  "text": "Why do I see 34.198.182.201 or 34.199.8.144 when I ping my hostname?\nLast updated: April 10, 2024\nThe IP addresses\n34.198.182.201\nand\n34.199.8.144\nare the direct locations for our web redirect servers. If you have a hostname setup as a web redirect, port 80 redirect or have an offline page enabled, these are the IPs that will be assigned to your host.\nPreviously, our redirect servers pointed to\n8.23.224.90\n,\n50.19.220.154\nand\n52.204.110.189.",
+  "raw_file": "raw/support_knowledgebase_why-do-i-see-8-23-224-90-when-i-ping-my-host-name_64f87cf6fa.html"
+}

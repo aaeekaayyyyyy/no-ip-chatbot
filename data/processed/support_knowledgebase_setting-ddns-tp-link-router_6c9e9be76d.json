@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/setting-ddns-tp-link-router",
+  "title": "How to Setup and Configure Dynamic DNS (DDNS) in a TP-Link Router",
+  "category": "routers-and-firewalls",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:28:30.154052+00:00",
+  "text": "How to Setup and Configure Dynamic DNS (DDNS) in a TP-Link Router\nLast updated: November 19, 2025\nWhat is the DDNS option on a TP-Link Router?\nThe\u00a0Dynamic DNS (DDNS) option on your TP\u2011Link router means linking a static hostname at No\u2011IP to your changing public IP address. Once enabled, the router automatically updates the hostname whenever your IP changes, making remote access to your home network seamless and avoiding the need for manual IP updates.\nArticle Summary\nLog into your TP\u2011Link router via its default gateway.\nNavigate to the\nDynamic\u202fDNS\nsection (usually under\nAdvanced\u202f\u2192\u202fNetwork\u202f\u2192\u202fDynamic\u202fDNS\n).\nSelect\nNo\u2011IP\nas the service provider and enter your DDNS\u202fKey username, password, and hostname.\nEnable the DDNS setting and save the configuration.\nVerify the hostname is updated with your current public IP address to confirm remote access will work.\nStep 1:\nLogin to your TP-Link router via the default gateway.\nStep 2:\nOnce logged in, click on \u201cDynamic DNS.\u201d\nStep 3:\nSelect\nNo-IP\nas the service provider. Next, enter your\u00a0DDNS Key username and DDNS Key password, as well as all.ddnskey.com as the domain. Then click \u201cEnable DDNS.\u201d\nDDNS Key\nusernames and passwords are created individually for each hostname or group of hostnames. They\u00a0are generated\u00a0from the\nDNS Records\npage in your account.\nStep 5:\nClick \u201cSave.\u201d\nCongratulations, the TP-Link router\u00a0will now send No-IP updates whenever the IP address changes",
+  "raw_file": "raw/support_knowledgebase_setting-ddns-tp-link-router_6c9e9be76d.html"
+}

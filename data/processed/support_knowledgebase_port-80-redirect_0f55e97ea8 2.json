@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/port-80-redirect",
+  "title": "Port 80 Redirect",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:05:39.696139+00:00",
+  "text": "Port 80 Redirect\nLast updated: April 14, 2026\nPort 80 Redirect is no longer a\u00a0standalone feature. To create a port 80 redirect, you now create a \u201cURL Redirect\u201d and append a port number to the target, e.g., https://noip.com:8000.\nPort 80 Redirect\nPort 80 redirect is a useful feature provided by No-IP.com. Since Port 80 is the default port for HTTP\u00a0(Hypertext Transfer Protocol), most servers and systems across the globe use Port 80. It is very common for Internet Service Providers (ISP) to block all data to this port. You can resolve this by redirecting traffic to a different port using our Port 80 Redirect feature found on the\nHostname\nModify\npage.\nHow to Configure Port 80 Redirect\nNavigate to this feature from your No-IP account by clicking\nMy Services\non the left menu, then\nDNS Records\n. Click the\nAdd A Hostname\nbutton to begin.\nEnter a\nHostname.\nHere we used \u201cexample\u201d and selected \u201cddns.net\u201d as the domain.\nUnder\nHostname Type\n, select\nPort 80 Redirect.\nEnter your current Public IP Address in the\nIP Address\nfield.\nEnter the\nPort\nnumber you would like the HTTP requests sent to.\nScroll down and click the\nAdd Hostname\nbutton when finished to save your configuration.\nClick on the images to enlarge them.",
+  "raw_file": "raw/support_knowledgebase_port-80-redirect_0f55e97ea8.html"
+}

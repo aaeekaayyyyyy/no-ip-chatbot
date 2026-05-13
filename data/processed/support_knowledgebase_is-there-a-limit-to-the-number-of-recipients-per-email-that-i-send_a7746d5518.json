@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/is-there-a-limit-to-the-number-of-recipients-per-email-that-i-send",
+  "title": "Recipient Limits per Email Sent",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:31:05.302291+00:00",
+  "text": "Recipient Limits per Email Sent\nLast updated: October 24, 2022\nYes, in order to help protect against spam and mail flooding attacks,\nNo-IP\nlimits the number of recipients per email to 50. They can be either in the To:, CC:, or BCC: address lines, but there\u2019s a maximum of 50 allowed. If you need to send the same message to more than 50 addresses, you\u2019ll have to break the message up in groups of 50 in order to send it.\nDon\u2019t forget that each recipient counts towards your total mail allowance, so sending one message to 50 people is the same as sending 50 individual messages for the purposes of\u00a0measuring\u00a0usage.",
+  "raw_file": "raw/support_knowledgebase_is-there-a-limit-to-the-number-of-recipients-per-email-that-i-send_a7746d5518.html"
+}

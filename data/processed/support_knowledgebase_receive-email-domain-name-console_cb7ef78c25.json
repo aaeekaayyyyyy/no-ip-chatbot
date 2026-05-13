@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/receive-email-domain-name-console",
+  "title": "How Do I Receive Email for My Domain Name?",
+  "category": "my-no-ip",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:29:13.239895+00:00",
+  "text": "How Do I Receive Email for My Domain Name?\nLast updated: April 10, 2024\nThe DNS MX record is what controls which email server is responsible for receiving your domain\u2019s email. You can edit your MX records by clicking on \u201cDynamic DNS\u201d in our account management system,\u00a0then clicking \u201cModify\u201d on the root hostname for your domain (i.e. your domain.com or yourhost.ddns.net). You can then select \u201cAdd MX Records\u201d and in the MX field enter in your mail server (i.e. mail.domain.com) and select the Priority. Please keep in mind MX records are ranked in priority. The lowest priority being the first MX record that will be used. Once set select \u201cUpdate Hostname\u201d and the MX record change will be live within 30 minutes.\nBy default, No-IP sets up the host mail.domain.com to handle mail for your domain. You\u2019ll need to have a mail server running on that host. Alternatively, you may update your MX\u00a0records to point to a mail server/provider that is configured to receive mail for your domain.\nIf you do not want the hassle of configuring and maintaining your own mail server consider our\nIMAP/POP3 Managed\nmail service.",
+  "raw_file": "raw/support_knowledgebase_receive-email-domain-name-console_cb7ef78c25.html"
+}

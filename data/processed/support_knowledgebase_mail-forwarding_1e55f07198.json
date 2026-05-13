@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/mail-forwarding",
+  "title": "How to Setup Mail Forwarding",
+  "category": "general",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:28:42.137623+00:00",
+  "text": "How to Setup Mail Forwarding\nLast updated: August 5, 2024\nWhat is Mail Forwarding?\nMail Forwarding\nis a managed mail service allows you to easily setup an email address for your domain. With your new email address, you can\u00a0receive emails at your new address and have them forwarded to a different address or multiple addresses of your choice.\nSetup\nThe first step is to add our MX record\u00a0(mx.noip.com) to your domain.\nIf your domain or hostname is not managed by No-IP.com, you\u00a0must specify our mail server for your domain. Login\u00a0to\u00a0your DNS provider\u2019s control panel\u00a0and set your\u00a0highest priority (lowest number) MX record to\nmx.noip.com\n.\nIf you purchased Mail Forwarding for a No-IP\nPlus Managed DNS\ndomain or a\nNo-IP Enhanced\nDynamic DNS hostname, the MX record will be added automatically.\nCreate an Email Address:\nNext you must create the\u00a0mail forwarding address.\nLog into your No-IP account\nClick on\nMy Services\nthen\nEmail.\nClick on\nConfigure\nfor your domain.\nClick\nAdd New Account.\nIn the\nForward User\nfield,\nenter the email address you want to create.\nIn the\nFwd To Address\nfields,\nenter the addresses you want to forward the messages to.\nOnce you are done filling out the fields, click on\nAdd Forward.",
+  "raw_file": "raw/support_knowledgebase_mail-forwarding_1e55f07198.html"
+}

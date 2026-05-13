@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-dns-servers-do-i-use-with-no-ip-plus-managed-dns",
+  "title": "What DNS Servers Do I Use for a Custom Domain?",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:06:25.593813+00:00",
+  "text": "What DNS Servers Do I Use for a Custom Domain?\nLast updated: June 5, 2023\nGo to your domain name registrar and set the following name servers for your custom domain; make sure to list all four in this order:\nns1.no-ip.com\nns2.no-ip.com\nns3.no-ip.com\nns4.no-ip.com\nThis will point your domain to No-IP. If you\u2019re using a custom domain on Pro Dynamic DNS or Plus Managed DNS you will need to make this change.\nNote:\nKeep in mind that these are not the DNS servers that you specify in your Internet settings for your computer. Our DNS servers do not perform recursive DNS queries. This means that we do not resolve DNS for domains not managed by No-IP. Please use your ISP\u2019s nameservers for this purpose.",
+  "raw_file": "raw/support_knowledgebase_what-dns-servers-do-i-use-with-no-ip-plus-managed-dns_4da15c3402.html"
+}

@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-about-spf-with-alternate-port-smtp",
+  "title": "SPF with Alternate-port SMTP?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:31:03.321615+00:00",
+  "text": "SPF with Alternate-port SMTP?\nLast updated: October 24, 2022\nIf you are creating an SPF record for your domain that uses Alternate-port SMTP, simply add this token to your SPF string:\ninclude:no-ip.com\n. This way, if the IP address of smtp-auth.no-ip.com ever changes, your SPF record will remain valid.\nAn example SPF record (and one you can use) is: v=spf1 include:no-ip.com -all\nDid this answer your question? If not don\u2019t hesitate to contact our\nsupport\nteam for\u00a0additional assistance.",
+  "raw_file": "raw/support_knowledgebase_what-about-spf-with-alternate-port-smtp_19d3c9ab1c.html"
+}

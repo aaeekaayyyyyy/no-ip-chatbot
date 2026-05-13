@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/trustcor-find-intermediate-certificate",
+  "title": "Intermediate Certificates",
+  "category": "general",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:32.722688+00:00",
+  "text": "Intermediate Certificates\nLast updated: March 6, 2024\nThe Intermediate Certificate acts as a middle-man between the Certificate Authority\u00a0and the end-user SSL.\nA Root CA is a Certificate Authority (in this case, Digicert) that owns one or more trusted roots.\nThat means that they have roots in the trust stores of the major browsers.\nAn intermediate CA is a Certificate Authority that issues off an intermediate root.\nThey do not have roots in the browser\u2019s trust lists, instead their intermediate roots chain back to a trusted third-party root (the root from Digicert).\nThe intermediate certificates are included in the \u201cPem Chain\u201d download.\nYou can also download the Intermediate Certificates and Root Certificate\u00a0separately\u00a0from\u00a0Digicert here:\nhttps://www.digicert.com/kb/digicert-root-certificates.htm\nMore Information\nYou can find more information about\u00a0Digicert SSLs from their\nKnowledge Base.",
+  "raw_file": "raw/support_knowledgebase_trustcor-find-intermediate-certificate_da69b4a3e1.html"
+}

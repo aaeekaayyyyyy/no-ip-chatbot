@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/isp-tag",
+  "title": "ISP Tags: What are they and What do they do?",
+  "category": "dns",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:26.544664+00:00",
+  "text": "ISP Tags: What are they and What do they do?\nLast updated: November 19, 2018\nNo-IP\ndoes not have an ISP tag. These are used when transferring administrative contact information to another person/company. You do not need to do this. Only update your DNS servers when transferring your domain to us.\nYour new DNS servers will be the following:\nns1.no-ip.com\nns2.no-ip.com\nns3.no-ip.com\nns4.no-ip.com",
+  "raw_file": "raw/support_knowledgebase_isp-tag_a4b3e84016.html"
+}

@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/i-get-an-error-about-my-nameservers-not-being-properly-delegated-when-viewing-my-hosts-how-do-i-fix-this",
+  "title": "I get an error about my nameservers not being properly delegated when viewing my hosts. How do I fix this?",
+  "category": "dns",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:02.194470+00:00",
+  "text": "I get an error about my nameservers not being properly delegated when viewing my hosts. How do I fix this?\nLast updated: September 15, 2022\nYou are seeing this error because you\u2019ve purchased the No-IP Plus Managed DNS\u00a0service for your domain. The\u00a0domain you\u00a0declared in our system does not have its nameservers set to the No-IP name servers. \u00a0In order for our DNS products to work with your domain, you will need to set them to:\nns1.no-ip.com\nns2.no-ip.com\nns3.no-ip.com\nns4.no-ip.com\nIf your domain registration is with No-IP, you can manage your name servers by clicking on the \u201cMy Services\u201d > \u201cDomain Registration\u201d tab. Then selecting \u2018Configure\u2019 next to the domain you want to update.\nPull down the Name server, set \u201cNo-IP Plus Defaults\u201d and it will auto populate the name servers for the Plus DNS service.\nIf your domain is not registered with No-IP, you can make these changes with your current registrar. \u00a0They should have instructions on how to update or set name servers in their support documentation.\nNote\n: Domain names\u00a0will need to\u00a0take a mandatory 24 \u2013 72 hour propagation period to fully propagate to all of the root DNS servers.",
+  "raw_file": "raw/support_knowledgebase_i-get-an-error-about-my-nameservers-not-being-properly-delegated-when-viewing-my-hosts-how-do-i-fi_579efde8a0.html"
+}

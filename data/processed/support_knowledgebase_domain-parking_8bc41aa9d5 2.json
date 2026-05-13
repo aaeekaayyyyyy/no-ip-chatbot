@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/domain-parking",
+  "title": "Domain Parking",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:06:23.667764+00:00",
+  "text": "Domain Parking\nLast updated: March 6, 2024\nA parked domain will point to No-IP\u2019s Domain Parking page.\nYou can select the page title, a limited amount of text, and contact email address to be shown on the\u00a0parked page.\nWhere to find Domain Parking\nThis\u00a0can be found in your No-IP account by clicking on My Services\u00a0on the left navigation bar.\u00a0 Under My services you will need to click on Managed DNS.\nOn that page, find your domain and click the Parking button to begin.\nOn the parking page, you can enable Domain Parking by checking the Enable box and adding a page title, including any informational text you would like displayed and a contact email address.\nClick the Update button when finished. Once fully propagated (24 to 48 hours), your domain will resolve to the Domain Parking page.\u00a0 The image below provides an example of what your parked domain will look like.",
+  "raw_file": "raw/support_knowledgebase_domain-parking_8bc41aa9d5.html"
+}

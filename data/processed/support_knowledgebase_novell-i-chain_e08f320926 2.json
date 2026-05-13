@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/novell-i-chain",
+  "title": "Novell iChain",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:06:49.103261+00:00",
+  "text": "Novell iChain\nLast updated: October 19, 2022\nGenerating a Certificate Signing Request (CSR) Using Novell iChain\nPlease note, as of January 2011, all CSR\u2019s must be generated with a key length of 2048\nStep 1:\nStart the iChain Management http://youriChain:1959/appliance/config.html.\nStep 2:\nSelect the \u201cHome-Certificate Maintenance\u201d panel.\nStep 3:\nSelect \u201cCreate\u201d to create the CSR.\nEnter the following fields:\nCertificate name \u2013 Any alphanumeric name as long as it is unique.\nSubject name \u2013 The DNS name of the site that is to be secured.\nSignature algorithm \u2013 can be SHA or MD5.\nRSA Key size \u2013 use 1024 bits.\nSelect \u2018Use external certificate authority.\u2019\nOrganization \u2013 The company that owns the website.\nNote:\nEntering spaces may cause problems.\nCity, State or Province code and two character country code.\nSelect OK.\nThe Certificate Maintenance panel will now look like this:\nStep 4:\nSelect \u201cApply\u201d to generate the CSR. When it is ready the Status will indicate \u201cCSR in Progress.\u201d\nWhen you select \u2018View the CSR.\u2019 You should see:\nThis is your certificate request that you will need during application.\nStill have questions? Contact our\nsupport\nteam now!",
+  "raw_file": "raw/support_knowledgebase_novell-i-chain_e08f320926.html"
+}

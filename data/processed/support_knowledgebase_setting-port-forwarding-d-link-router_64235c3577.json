@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/setting-port-forwarding-d-link-router",
+  "title": "How to Port Forward a D-Link Router",
+  "category": "routers-and-firewalls",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:29:20.726647+00:00",
+  "text": "How to Port Forward a D-Link Router\nLast updated: April 8, 2024\nD-Link Dynamic DNS service is terminated as of July 2nd, 2020.\nMove to No-IP\nfor free or save on a paid upgrade to maintain your remote access setup.\nStep 1:\nLogin to the D-Link router via the default gateway address.\nStep 2:\nClick on \u201cAdvanced.\u201d\nStep 3:\nClick \u201cPort Forwarding.\u201d\nPlease Note:\nThis page may differ depending on your firmware version.\nStep 4:\nEnter the Name, IP Address, and Port. The port number should go under both \u201cStart\u201d and \u201cEnd.\u201d Choose \u201cAlways\u201d under Schedule and \u201cAny\u201d under Traffic Type.\nYou should now be able to connect to your device via a web browser. Simply enter your hostname followed by the port number into the address bar. For example http://hostname.ddns.net:8000\nPlease\u00a0Note:\nIf you are using a mobile application, you will simply need to use your hostname to connect. The application should already specify the port when attempting to make the connection.",
+  "raw_file": "raw/support_knowledgebase_setting-port-forwarding-d-link-router_64235c3577.html"
+}

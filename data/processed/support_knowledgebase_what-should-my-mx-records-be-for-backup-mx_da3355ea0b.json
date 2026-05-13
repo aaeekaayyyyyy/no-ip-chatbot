@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-should-my-mx-records-be-for-backup-mx",
+  "title": "What Should My MX Records Be For Backup MX?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:43.800517+00:00",
+  "text": "What Should My MX Records Be For Backup MX?\nLast updated: October 28, 2014\nA domain with\nBackup\nMX should have the MX records shown below, your primary MX record that points at your mail server must have the lowest number (highest priority).\u00a0 mail1.no-ip.com must also have a lower number than mail2.no-ip.com.\nExample:\nHost\nPriority\nmail.domain.com\n5\nmail1.no-ip.com\n10\nmail2.no-ip.com\n15",
+  "raw_file": "raw/support_knowledgebase_what-should-my-mx-records-be-for-backup-mx_da3355ea0b.html"
+}

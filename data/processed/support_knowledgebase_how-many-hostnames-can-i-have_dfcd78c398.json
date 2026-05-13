@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/how-many-hostnames-can-i-have",
+  "title": "How Many Hostnames Can I Have?",
+  "category": "dns",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:18.135953+00:00",
+  "text": "How Many Hostnames Can I Have?\nLast updated: August 6, 2025\nFree Account:\n1 Hostname\nDynamic DNS\n:\nEnhanced Dynamic DNS:\nStarts with 3 hostnames and can be upgraded to a max of 25 hostnames.\nPro Dynamic DNS:\nStarts with 50 hostnames and scalable to your needs. Available to use with custom domains.\nBranded Remote Access:\nScalable DDNS hostname plans on a custom domain. Also offers white label and API access.\nManaged DNS\n:\nPlus Managed DNS:\nUnlimited\u00a0DNS records with a limit of 5\u00a0Dynamic DNS update clients (per zone).\nPremium Managed DNS\n: Unlimited\u00a0DNS records with a limit of 25\u00a0Dynamic DNS\u00a0update clients (per zone).",
+  "raw_file": "raw/support_knowledgebase_how-many-hostnames-can-i-have_dfcd78c398.html"
+}

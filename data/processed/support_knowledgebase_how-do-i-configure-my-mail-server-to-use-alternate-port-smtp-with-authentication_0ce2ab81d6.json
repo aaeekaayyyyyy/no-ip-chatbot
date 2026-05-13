@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/how-do-i-configure-my-mail-server-to-use-alternate-port-smtp-with-authentication",
+  "title": "How Do I Configure My Mail Server to Use Alternate-Port SMTP with Authentication?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:30:30.605214+00:00",
+  "text": "How Do I Configure My Mail Server to Use Alternate-Port SMTP with Authentication?\nLast updated: April 22, 2024\nHere are some links to documentation on setting up mail servers to use an SMTP gateway for all outgoing mail with authentication. This is only a short list of popular MTAs. For other mail servers please consult their documentation or contact the publishers technical support.\nExchange\nA Quick Guide to Using Alternate-port SMTP with Exchange\nExim\nExim 4.10 Specification, 32.5. Authentication by an Exim client\nMDaemon\nUser Manual pages 48-49, Section\nSetup Menu\nunder\nServer Settings\nin the\nPort\nsection you can change the port your Smart Host is set to use. Then go to the User Manual pages 111-114, Section\nDomain Manager\nthen\nSmart Host\n.\nHome > Downloads > MDaemon Messaging Server > Manual\nNOTE: MDaemon 7.0 & 7.1 have a bug which causes the AUTH request to not be sent when using an alternate port. Please use a previous version or get an update from Alt-N (not available as of 2004-06-24)\nPostfix\nPostfix official documentation\nis the first place to start or you can use\nNo-IP\u2019s Postfix guide\n.\nQmail\nRemote-Auth Patch\nSendmail\nConfiguring Sendmail for use with Alternate-port SMTP\nSendmail Official documentation\nSuse.com \u2013 SMTP-AUTH Client with Sendmail",
+  "raw_file": "raw/support_knowledgebase_how-do-i-configure-my-mail-server-to-use-alternate-port-smtp-with-authentication_0ce2ab81d6.html"
+}

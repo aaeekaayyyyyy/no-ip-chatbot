@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/can-i-temporarily-disable-monitoring-while-i-fix-my-server",
+  "title": "Can I Temporarily Disable Monitoring while I Fix my Server?",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:27:29.830815+00:00",
+  "text": "Can I Temporarily Disable Monitoring while I Fix my Server?\nLast updated: April 22, 2024\nYou should be able to disable your monitoring service by following these steps:\nFirst, log into\u00a0your No-IP portal.\nThen\u00a0navigate the left menu bar to\nMy Services\n>\nServer Monitoring\n.\nNext, click\nConfigure\nand then click the\nEdit\nbutton\u00a0on the monitoring service you wish to disable.\nTo disable, toggle the\nA\nctive\nradio\u00a0option to \u201cNo\u201d and click \u201cUpdate\u201d.\nWhen you are ready to have the monitoring service resume, toggle the\nA\nctive\nradio\u00a0option back to\nYes\nand click\nUpdate\n.\nWe hope this quick guide was able to provide insight.\u00a0If not, please feel free to contact our\nsupport\nteam for additional assistance.",
+  "raw_file": "raw/support_knowledgebase_can-i-temporarily-disable-monitoring-while-i-fix-my-server_4fdff1ca5b.html"
+}

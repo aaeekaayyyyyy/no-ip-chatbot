@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/i-just-added-a-mx-record-and-i-cannot-receive-email",
+  "title": "I Just Added an MX Record and I Cannot Receive Email",
+  "category": "troubleshooting",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:31:02.047181+00:00",
+  "text": "I Just Added an MX Record and I Cannot Receive Email\nLast updated: September 15, 2022\nThis guide is in reference to Mail Reflector and its MX record.\nMail Reflector ensures you are able to receive email even if your ISP blocks port 25. It also provides all the features of Backup MX.\nAdditions of a new MX Record to your mail server can take up to 5 minutes. It is advised to not try to send any mail until this time period has passed. Some mail servers might cache the old mail record, which will take additional time.\nIf sufficient time has passed and you are at the same location as the mail server, a\nwww.portchecktool.com\nsimple port check test on SMTP port 25 may also help diagnose the problem.",
+  "raw_file": "raw/support_knowledgebase_i-just-added-a-mx-record-and-i-cannot-receive-email_721349bb80.html"
+}

@@ -1,0 +1,9 @@
+{
+  "url": "https://www.noip.com/support/knowledgebase/what-does-auth-code-incorrect-or-not-supplied-mean",
+  "title": "What Does \"Auth Code Incorrect or Not Supplied\" Mean?",
+  "category": "Knowledgebase",
+  "last_updated": null,
+  "scraped_at": "2026-04-23T03:05:17.960032+00:00",
+  "text": "What Does \"Auth Code Incorrect or Not Supplied\" Mean?\nLast updated: April 22, 2024\nAre you getting the response, \u201cAuth Code Incorrect or Not Supplied\u201d? Auth code incorrect or not supplied\u00a0means you were attempting to transfer a domain with a TLD of a registrar that implements the EPP system. The authorization code is a 6 to 16 character code assigned by the registrar. The auth code is basically a password for the domain.\nAuth codes are an extra security measure, ensuring that only the owner of the domain can make transfers. If you do not know your auth code, you can obtain it from your registrar. Registrars are contractually required to provide the auth code upon request\u00a0of the registrant. Request the auth code from your current registrar and enter it in the Auth Code (EPP) field during the transfer setup process.\nDid this answer your question? If not, contact our\nsupport\nteam for additional assistance.",
+  "raw_file": "raw/support_knowledgebase_what-does-auth-code-incorrect-or-not-supplied-mean_f03250d2ad.html"
+}
